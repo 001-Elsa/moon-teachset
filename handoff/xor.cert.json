@@ -1,0 +1,40 @@
+{
+  "format": "teach-cert/1",
+  "kind": "minimum",
+  "lesson": [
+    [
+      "01",
+      "亮"
+    ],
+    [
+      "11",
+      "灭"
+    ]
+  ],
+  "lower": [
+    {
+      "questions": [
+        "00"
+      ],
+      "rival": "OR"
+    },
+    {
+      "questions": [
+        "01"
+      ],
+      "rival": "OR"
+    },
+    {
+      "questions": [
+        "10"
+      ],
+      "rival": "OR"
+    },
+    {
+      "questions": [
+        "11"
+      ],
+      "rival": "ZERO"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "001-Elsa/teachset"
+
+import {
+  "001-Elsa/teachverify",
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn analyze(@teachverify.Task, @teachverify.Limits) -> Analysis
+
+pub fn analyze_with(@teachverify.Task, @teachverify.Limits, Backend) -> Analysis
+
+// Errors
+
+// Types and methods
+#derive(Eq, @debug.Debug)
+pub(all) enum Analysis {
+  Certified(@teachverify.Certificate)
+  Inconclusive
+  InvalidInput(String)
+}
+pub fn Analysis::equal(Self, Self) -> Bool
+pub fn Analysis::not_equal(Self, Self) -> Bool
+pub fn Analysis::to_repr(Self) -> @debug.Repr
+
+#derive(Eq, @debug.Debug)
+pub(all) enum Backend {
+  Constraint
+  Proposed(Array[Int32])
+}
+pub fn Backend::equal(Self, Self) -> Bool
+pub fn Backend::not_equal(Self, Self) -> Bool
+pub fn Backend::to_repr(Self) -> @debug.Repr
+
+// Type aliases
+
+// Traits

@@ -1,0 +1,2771 @@
+[
+ {
+  "module": "0717lee/moonav1",
+  "version": "0.2.3",
+  "sha256": "541c3a639081e94422c6b8d1311396926dd5bfaa539f636891863d7165e0fcc4",
+  "read_files": 132,
+  "examples": [
+   [
+    "av1_alpha_decode.mbt",
+    "pub fn av1_decode_alpha_tile("
+   ],
+   [
+    "av1_block_reconstruct.mbt",
+    "pub fn av1_reconstruct_tx_luma("
+   ],
+   [
+    "av1_cdef.mbt",
+    "pub fn av1_cdef_filter_plane("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "0717lee/moonflac",
+  "version": "0.2.4",
+  "sha256": "c58a56deed90b7b4fe9cef4b7b9ce377c2472c31327c5a5ac0e8167e06d46e74",
+  "read_files": 129,
+  "examples": [
+   [
+    "browser/bridge.mbt",
+    "pub fn decode_browser(data : Bytes) -> Unit {"
+   ],
+   [
+    "browser/bridge_js.mbt",
+    "pub fn js_decode(data : Bytes) -> Unit {"
+   ],
+   [
+    "browser/bridge_wasm.mbt",
+    "pub fn run_decode() -> Unit {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "0717lee/pixelforge",
+  "version": "0.20.5",
+  "sha256": "51ce8d9afeb3aa6ceb5123cb168730ae98b3ad2c6054632d4b988d02a4ef68f8",
+  "read_files": 132,
+  "examples": [
+   [
+    "adaptive_threshold.mbt",
+    "pub fn Image::sauvola("
+   ],
+   [
+    "affine.mbt",
+    "pub fn Affine::identity() -> Affine {"
+   ],
+   [
+    "avif.mbt",
+    "pub fn avif_decode(data : Array[Byte]) -> Image? {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "1123Javayanglei/vscode-chat-proxy",
+  "version": "0.10.2",
+  "sha256": "1f93d7b5d81c16c1a13ee2431f3a60b336bf8fb23d6da5021c2b629db74569b0",
+  "read_files": 25,
+  "examples": [
+   [
+    "config/config.mbt",
+    "pub fn default_config() -> Config {"
+   ],
+   [
+    "internal/httpparse/httpparse.mbt",
+    "pub fn contains_ignore_ascii_case("
+   ],
+   [
+    "monitor/flow.mbt",
+    "pub fn default_store_dir(port~ : Int32) -> String {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "AlexenderSokolov/moonmetamath",
+  "version": "0.9.2",
+  "sha256": "075cbff754e8a01770b82ef2e534683138dcf519d2e681f0cf9be904ba77144d",
+  "read_files": 83,
+  "examples": [
+   [
+    "api.mbt",
+    "pub fn dispatch_json(request : String) -> String {"
+   ],
+   [
+    "src/core/dispatch.mbt",
+    "pub fn new_engine() -> Engine {"
+   ],
+   [
+    "src/core/export.mbt",
+    "pub fn export_normal_proof("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "Atman-Angle/fuelguard-codec",
+  "version": "0.1.1",
+  "sha256": "1496dfb602d9ab6bff8c84b028397cf627e544548bef5a3e2935fccd4ec152ed",
+  "read_files": 77,
+  "examples": [
+   [
+    "src/binary/api.mbt",
+    "pub fn decode_module(bytes : Bytes) -> Result[@lib.Module, DecodeError] {\r"
+   ],
+   [
+    "src/binary/compiler_fact_sites.mbt",
+    "pub fn compiler_fact_opcode_offsets("
+   ],
+   [
+    "src/binary/decode.mbt",
+    "pub fn decode_module_with_detail("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "Atman-Angle/moonwasm-fuelguard",
+  "version": "0.2.2",
+  "sha256": "017167b7042183b8869c18ab3806f06bab96a5f2de39312197a5c56a2cfac907",
+  "read_files": 205,
+  "examples": [
+   [
+    "analysis.mbt",
+    "pub fn ModuleIndex::function_count(self : Self) -> Int32 {"
+   ],
+   [
+    "artifact_marker.mbt",
+    "pub fn verify_builtin_artifact("
+   ],
+   [
+    "builtin_passes.mbt",
+    "pub fn FuelPass::new(config : FuelConfig) -> Self {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/awk",
+  "version": "0.1.0",
+  "sha256": "f7746070a2f1b5d1419d92fb9082597e2cbd0e539cf0ac9d3ddb6029f8fcfd24",
+  "read_files": 11,
+  "examples": [
+   [
+    "internal/streams/streams.mbt",
+    "pub fn Host::new() -> Host {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/base32",
+  "version": "0.1.9",
+  "sha256": "8205bb9fa188c73060d96dc3974baf71d6fecc332215d9a478fbe5fd22a425b3",
+  "read_files": 9,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/base64",
+  "version": "0.2.9",
+  "sha256": "80242f084694dffaab47aedb83adfc5732d000c3ba9606cb17eee45082be8731",
+  "read_files": 8,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/basename",
+  "version": "0.2.7",
+  "sha256": "c92a523b1d0159bdd4ebca6590b314c5e5691b91020fa4e235dcaad40cf9b5b0",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/cat",
+  "version": "0.2.9",
+  "sha256": "06e90c44787c545e01528a0b2b04974d6d4465abbed64114cf41be01ceb4e7b7",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/chmod",
+  "version": "0.2.9",
+  "sha256": "2688ea5a19926da992b6cf4eb19111c292d40c937518ab9aa6093b3fb4a701de",
+  "read_files": 9,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/cksum",
+  "version": "0.1.9",
+  "sha256": "61de28453ae9256b8d62415b2ca8d2dc16cc43e189926edab25337a750112a74",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/clear",
+  "version": "0.1.0",
+  "sha256": "a535175ab8d28686e1d6977d4cbf1dc0812c4d739f63eb65268606190d44bf54",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/cmp",
+  "version": "0.2.7",
+  "sha256": "e8ce88ee0a023a781fbf701155f18476c60203879955ca65d794108877b3d8cd",
+  "read_files": 7,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/column",
+  "version": "0.1.11",
+  "sha256": "7fd2663b9f906db505fed6c388a14c423fbd19c13eb84764a1bd88e61748642f",
+  "read_files": 26,
+  "examples": [
+   [
+    "internal/layout/grid.mbt",
+    "pub fn grid_shape("
+   ],
+   [
+    "internal/layout/fields.mbt",
+    "pub fn Separator::table_fields("
+   ],
+   [
+    "internal/layout/plan.mbt",
+    "pub fn Separator::observe_fields("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/comm",
+  "version": "0.2.10",
+  "sha256": "31d0fd425166f4f1a3e53a31d2815bfa2a6eb641615c58535534e3e7cad399bd",
+  "read_files": 7,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/core",
+  "version": "0.11.10",
+  "sha256": "101e0a2451640d84036e9809f1e0fc97f670c2d71bf24458721f4b20b97b3b9b",
+  "read_files": 192,
+  "examples": [
+   [
+    "bytere/record_count.mbt",
+    "pub fn RecordMatcher::count_records("
+   ],
+   [
+    "bytere/utf8.mbt",
+    "pub fn compile_utf8("
+   ],
+   [
+    "bytere/span_input.mbt",
+    "pub fn RecordMatcher::search_bytes("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/cp",
+  "version": "0.2.9",
+  "sha256": "b7b3eb1ff52790fe266e0b200eff91f997a492f2d6fadb1a8fcec4f43c4c61b1",
+  "read_files": 8,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/csplit",
+  "version": "0.2.8",
+  "sha256": "d2edab7c64c47ca554477ff17dd3efcda1f48208344c232303655d997bfb1afe",
+  "read_files": 9,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/curl",
+  "version": "0.2.10",
+  "sha256": "a512039d21ee612a1d669b7bd2796856424805bba7460e72b4033b79a349c3eb",
+  "read_files": 53,
+  "examples": [
+   [
+    "internal/download/cookies.mbt",
+    "pub fn CookieJar::new() -> CookieJar {"
+   ],
+   [
+    "internal/download/types.mbt",
+    "pub fn options("
+   ],
+   [
+    "internal/download/url.mbt",
+    "pub fn remote_name(url : String) -> String raise TransferError {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/cut",
+  "version": "0.2.10",
+  "sha256": "a524d9b0beaa4f99a08be6211fde030a026d242f948fd290d21241c8471983a8",
+  "read_files": 7,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/date",
+  "version": "0.1.8",
+  "sha256": "c7fc41902d81be24cdb4a3d97f971b32ba7cf07f4f2b66b54dc38c6f211fcf37",
+  "read_files": 6,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/df",
+  "version": "0.1.0",
+  "sha256": "73de403ab3752e9b5671c4db31f675abfc973925527dda910c9b389f73cc12f1",
+  "read_files": 7,
+  "examples": [
+   [
+    "internal/mounts/mounts.mbt",
+    "pub fn columns(text : String) -> Array[Column] raise {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/diff",
+  "version": "0.2.8",
+  "sha256": "9261758edd7e55312db29d070abe515a13ab25a84d6baac7bcb7123efa0d2ccf",
+  "read_files": 10,
+  "examples": [
+   [
+    "internal/compare/compare.mbt",
+    "pub fn lines(data : Bytes) -> Array[Line] {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/dirname",
+  "version": "0.2.7",
+  "sha256": "c2aaf29fccaf9ecd20a618e637a685c6c229d7353ec26bce51b8b29018769098",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/du",
+  "version": "0.1.0",
+  "sha256": "b16ef84176f4eeda06d19d1499e9d5f1a474315d206ad2d1caf63c0e0e80a80c",
+  "read_files": 8,
+  "examples": [
+   [
+    "internal/usage/usage.mbt",
+    "pub fn block_size(text : String) -> Int64 raise {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/echo",
+  "version": "0.2.6",
+  "sha256": "0dbe48ffa823b7e2050acf3f2656f127ee860700daac216c46dcefebb427aa32",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/env",
+  "version": "0.2.6",
+  "sha256": "283733b7372d802dfa47a86951e4476d260ce7f9401d8a1a2da6972adba3f083",
+  "read_files": 7,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/expand",
+  "version": "0.1.9",
+  "sha256": "db2f1a056d0c7025249fda13a9bf9347040707f1fb55237e1b006d6bf8bac7cb",
+  "read_files": 8,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/expr",
+  "version": "0.2.6",
+  "sha256": "13174e4782a5715172c229c4f5556161572777574c285aa71f02d2a13fe1cb40",
+  "read_files": 7,
+  "examples": [
+   [
+    "internal/expression/evaluate.mbt",
+    "pub fn truth(s : String) -> Bool {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/false",
+  "version": "0.2.6",
+  "sha256": "d11e6a48f9016d9f64d9c32fc6056ef7f824a81d2c2f7b38500f6b953161b8b4",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/find",
+  "version": "0.2.9",
+  "sha256": "9af5d618fb7df7e7b0d6dd5c408d30106e1f768ac2d5d625c3db1ec40fa118b7",
+  "read_files": 18,
+  "examples": [
+   [
+    "internal/expression/parser.mbt",
+    "pub fn Parser::peek(self : Parser) -> String? {"
+   ],
+   [
+    "internal/expression/time.mbt",
+    "pub fn TimeTest::matches("
+   ],
+   [
+    "internal/expression/optimize.mbt",
+    "pub fn Expression::contains_prune(self : Expression) -> Bool {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/fmt",
+  "version": "0.1.8",
+  "sha256": "af388ab999251a41e10b86e4d98da4ae49b1bf0477092f3f9665ec60347a060b",
+  "read_files": 7,
+  "examples": [
+   [
+    "internal/reflow/format.mbt",
+    "pub fn format("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/fold",
+  "version": "0.1.8",
+  "sha256": "112e0996c7af08b25520638d0da0d5ff2669ecf4f9d2cbef798e27407cc07e1b",
+  "read_files": 7,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/free",
+  "version": "0.1.0",
+  "sha256": "c3d2f62c1c37a0ccedf486d9e6cfa84381d3a18e2e1429b5ecd45b30b9181a23",
+  "read_files": 7,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/grep",
+  "version": "0.3.8",
+  "sha256": "df0698f4de96bc32250cd64340c1e5ed1fb41ecff5105b92df1447ca530ca569",
+  "read_files": 17,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/groups",
+  "version": "0.1.0",
+  "sha256": "e4d3e73146d4f6f864db101ac8e792f7d752e58d2acfe2f2dbd9e2d9cfa7cdd5",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/gunzip",
+  "version": "0.1.8",
+  "sha256": "88e66f7d0d34fccdcc251eaa9a0527b2b32af480fd5f5d4ae7754eeb6385efc8",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/gzip",
+  "version": "0.1.9",
+  "sha256": "d193ec4ca044671ad002d22682ee4ec984a515775049dd6cae021b0751182b1d",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/head",
+  "version": "0.2.8",
+  "sha256": "3bda6ef75b84bfb9e01a3e77d65ea931fbc393ed738ced653fac8f5397fb248b",
+  "read_files": 6,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/hexdump",
+  "version": "0.1.8",
+  "sha256": "c0168c6793138805a895aee48f09af0505e77de0c26821e9019c730a50c43873",
+  "read_files": 20,
+  "examples": [
+   [
+    "internal/format/custom_render.mbt",
+    "pub fn render_custom("
+   ],
+   [
+    "internal/format/lines.mbt",
+    "pub fn compile_lines("
+   ],
+   [
+    "internal/format/custom_parse.mbt",
+    "pub fn compile_format("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/hostname",
+  "version": "0.1.0",
+  "sha256": "8e13c6904237e4421228649932d083a1b7b7cb16766d1079666d8825f2148084",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/id",
+  "version": "0.1.1",
+  "sha256": "bdd0382dbd9ba4daa5b6cb13e14450dbddfc83fe690f42c18a4381daaae0aa62",
+  "read_files": 6,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/install",
+  "version": "0.1.0",
+  "sha256": "b92d1ee14cee87b3c6bc66d90632d37ebf7e681ba6db7e1ca7a5a1aa4855025c",
+  "read_files": 7,
+  "examples": [
+   [
+    "internal/copy/copy.mbt",
+    "pub fn mode(text : String) -> Int32 raise {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/join",
+  "version": "0.2.10",
+  "sha256": "c64ae08f2137687b1488a4f0204aa79571a04aab18470b3c691f8cade374dfce",
+  "read_files": 7,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/jq",
+  "version": "0.2.12",
+  "sha256": "b87b1b20fff09ab21fbbf4efd02c8029194cf83bba4a3083bf9044aaea9d2070",
+  "read_files": 247,
+  "examples": [
+   [
+    "internal/parser/parser.mbt",
+    "pub fn parse(input : String) -> @ast.Expr raise {"
+   ],
+   [
+    "internal/parser/program.mbt",
+    "pub fn parse_program(source : String, library~ : Bool = false) -> Program raise {"
+   ],
+   [
+    "internal/parser/lexer.mbt",
+    "pub fn lex(input : String) -> Array[Token] raise LexError {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/jqlog",
+  "version": "0.2.10",
+  "sha256": "c79f7ff5628b8a967b9dec8db456302a65217225847a661dabbed32c699a8121",
+  "read_files": 11,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/kill",
+  "version": "0.1.0",
+  "sha256": "3bb82672b7527e71549d13e69b2e55b178491bae1a579f7f3ec9264c9bb3d655",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/ln",
+  "version": "0.2.8",
+  "sha256": "4bc08d13f8f87070cf3033c18896fd58f9eaceb61f83a13ba4594ff2cb7c983e",
+  "read_files": 6,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/ls",
+  "version": "0.2.8",
+  "sha256": "fbb9ba8e22f28aec085bd928efe77a7cb851c0414e332894a454b9924731115b",
+  "read_files": 9,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/make",
+  "version": "0.2.12",
+  "sha256": "fe158a8528c27091ec96069320e5409446b6ef25c98a90ec8d5466166a0530b1",
+  "read_files": 26,
+  "examples": [
+   [
+    "internal/syntax/separators.mbt",
+    "pub fn split_rule_separator("
+   ],
+   [
+    "internal/syntax/shell_source.mbt",
+    "pub fn shell_source("
+   ],
+   [
+    "internal/syntax/words.mbt",
+    "pub fn valid_variable_name(name : String) -> Bool {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/md5sum",
+  "version": "0.1.8",
+  "sha256": "7345e2824f26a6e3c3db7a0d16b6106d30d851dc98acd7308d9dd0c8c1c3d16c",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/mkdir",
+  "version": "0.2.10",
+  "sha256": "6ac7b080df21d1be1f573e897c9f473afccf4d781f324ebb8d9e1e2b8bf8b035",
+  "read_files": 8,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/mktemp",
+  "version": "0.1.7",
+  "sha256": "188530a2922cf9394d897b8295de47f6bd7b8149064c6a964ceffc9a3f33899c",
+  "read_files": 7,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/mv",
+  "version": "0.2.11",
+  "sha256": "125ebc682423fbf39926d9ce3789f96a96c7fbe20fbbb62287ed1735ff32479c",
+  "read_files": 7,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/nl",
+  "version": "0.2.9",
+  "sha256": "141df50a5c3db44cfeca4793c26885438ed45d58e164563ff8ac20e1480b0d7f",
+  "read_files": 7,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/nproc",
+  "version": "0.1.0",
+  "sha256": "5d06e4bc7ad71c80ca9dc8f11846fe5126d976cf50e13eeb6f48a808b571fa19",
+  "read_files": 7,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/od",
+  "version": "0.1.8",
+  "sha256": "fd414006e39218fa01f45f2a1e59509618f130221eb5b0b29804138a31631cc6",
+  "read_files": 17,
+  "examples": [
+   [
+    "internal/format/address.mbt",
+    "pub fn labeled_address(offset : Int64, base : Int32, label : Int64?) -> String {"
+   ],
+   [
+    "internal/format/format.mbt",
+    "pub fn parse_formats(text : String) -> Array[Format] raise FormatError {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/paste",
+  "version": "0.2.8",
+  "sha256": "b8d16ebc2f856cd4a92d3cae91fffd3e33d356f3e6abe4267203e2792658a5cf",
+  "read_files": 6,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/patch",
+  "version": "0.2.8",
+  "sha256": "a11b22739814d3c84ca09598b9172eae2994bb7b4e62cabcce62d7ec66881587",
+  "read_files": 11,
+  "examples": [
+   [
+    "internal/hunks/apply.mbt",
+    "pub fn apply_hunks("
+   ],
+   [
+    "internal/hunks/parse.mbt",
+    "pub fn parse_unified(data : Bytes) -> Array[FilePatch] raise {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/printenv",
+  "version": "0.2.6",
+  "sha256": "f9cf744fa670771f90cb0b9d43c030be41d3dc9c2c95aec36d8a221c114b1723",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/printf",
+  "version": "0.2.7",
+  "sha256": "f3af84cd259feb38a5cab91d8a1bf9353836daa8e41c3d2b611d1d513ed5c92c",
+  "read_files": 9,
+  "examples": [
+   [
+    "internal/format/render.mbt",
+    "pub fn render(format : String, args : Array[String]) -> Result {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/ps",
+  "version": "0.1.1",
+  "sha256": "10462e002835b7598ce1b55f94e451128b912990743a82a04b8a341fe3b451b3",
+  "read_files": 6,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/pwd",
+  "version": "0.2.7",
+  "sha256": "f4fc28523ff98efb093ae324dcecad127245cbe5e16a2d41702f8261478ff0c3",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/readlink",
+  "version": "0.1.0",
+  "sha256": "8b34a3145a725908b99043deb2ce1848c78e74764a12ef17f3a651ad769673b3",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/realpath",
+  "version": "0.1.9",
+  "sha256": "f73c7c80f0142bfc402e259489bb5265441073065e566e445426fba297b981b3",
+  "read_files": 7,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/rev",
+  "version": "0.1.10",
+  "sha256": "7cb033258d7164301444fec37275f52cbe31a0748a9e4398069c18fca0825da6",
+  "read_files": 6,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/rg",
+  "version": "0.1.5",
+  "sha256": "8d461f566ad001726d1a933d0b02105df074284532efedf7bd13a87b8389eb8d",
+  "read_files": 245,
+  "examples": [
+   [
+    "internal/searcher/decode.mbt",
+    "pub fn Encoding::new(label : String) -> Encoding raise SearchError {"
+   ],
+   [
+    "internal/searcher/lines.mbt",
+    "pub fn LineStep::new(line_term : Byte, start : Int32, end : Int32) -> LineStep {"
+   ],
+   [
+    "internal/searcher/searcher.mbt",
+    "pub fn BinaryDetection::quit_byte(self : BinaryDetection) -> Byte? {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/rm",
+  "version": "0.2.8",
+  "sha256": "4428ccb310031464c213530d3a60c12138824dc68f05dc3a7b693b1c00efc7e9",
+  "read_files": 8,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/rmdir",
+  "version": "0.2.7",
+  "sha256": "75f6742ce2fbd31b1891279eae51c6b0c29316232f15506d6986c51af057fb5c",
+  "read_files": 8,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/sed",
+  "version": "0.2.8",
+  "sha256": "501c501c5f74711a97c8f8728e8561ad8db4e7a5affe0bbae7fe4db777b81af5",
+  "read_files": 16,
+  "examples": [
+   [
+    "internal/program/pattern.mbt",
+    "pub fn PreparedPattern::rejects(self : PreparedPattern, space : Space) -> Bool {"
+   ],
+   [
+    "internal/program/parser.mbt",
+    "pub fn compile(source : String, extended : Bool) -> Array[Command] raise {"
+   ],
+   [
+    "internal/program/substitute.mbt",
+    "pub fn substitute("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/seq",
+  "version": "0.2.9",
+  "sha256": "9eb95096420d9108fe14fdedfe8c27f3dc7349c4a29b7871c630f92300a982b1",
+  "read_files": 12,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/serve",
+  "version": "0.1.6",
+  "sha256": "bcc2e394e414e1f323f3c7c55846cb60c8002527d2308920f5b82a22646bf5c0",
+  "read_files": 11,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/sh",
+  "version": "0.2.13",
+  "sha256": "6f6324e32d9e3ef93f0656290c0957282304ee9da556ef6dc67983ef4da5fd5c",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/sha1sum",
+  "version": "0.1.8",
+  "sha256": "e251fd38c4b3be940ca4ac2dd6621c5c05641fc6f0751b4885afb0c9443f8c3e",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/sha256sum",
+  "version": "0.2.8",
+  "sha256": "7d6c7c96b1fe8e3784e383966d74fb81a2d3a38b620148c3d49d89015d488a9e",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/sha512sum",
+  "version": "0.1.8",
+  "sha256": "047bf9e9e052e950d1ca71a112507eb34712e8d0c807a63e8eea1df2c9705f45",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/sleep",
+  "version": "0.2.6",
+  "sha256": "97b46e228cd053b4de306fa569a4988551ea2d9ba06f1ed2af6d6bb32845ddad",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/sort",
+  "version": "0.2.11",
+  "sha256": "2a01b6944bddcd04b5ab9d9e5997bdc6956efaa67a6955653cd5019727a57708",
+  "read_files": 28,
+  "examples": [
+   [
+    "internal/order/spec.mbt",
+    "pub fn mode_from_flags(flags : Int32) -> CompareMode {"
+   ],
+   [
+    "internal/order/keys.mbt",
+    "pub fn transforms_key(modifiers : Modifiers) -> Bool {"
+   ],
+   [
+    "internal/order/compare.mbt",
+    "pub fn compare_entries("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/split",
+  "version": "0.1.14",
+  "sha256": "2679d210da6666f17852c1c388c4ae4cb15b8264ef2c49e018da9be5c5c41d73",
+  "read_files": 10,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/stat",
+  "version": "0.1.0",
+  "sha256": "4aa94a7c7b23b9a570263906fa8f4e2f35a789a440cf32e5604c559730ff55bd",
+  "read_files": 7,
+  "examples": [
+   [
+    "internal/format/format.mbt",
+    "pub fn parse(format : String) -> Array[Field] raise {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/strings",
+  "version": "0.1.8",
+  "sha256": "6afc4ba225d5d95052cda0ac84b0fd6776f44a245e81de7b47c4d6ed2abb804b",
+  "read_files": 6,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/tac",
+  "version": "0.1.11",
+  "sha256": "09f1f02c2be0940e8c5a894beecc0bbc0258460cfdc3c3e93ff5dbe0d8e8c6e9",
+  "read_files": 12,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/tail",
+  "version": "0.2.9",
+  "sha256": "6b8c816834db4b9b938f879612e6d7bc2e506ca4723b21f47de0b855daab1d1a",
+  "read_files": 9,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/tar",
+  "version": "0.1.0",
+  "sha256": "003e51e17c7347e4a5de3076fea50cfaf91930b0381bd2be793b6e978e043f52",
+  "read_files": 7,
+  "examples": [
+   [
+    "internal/ustar/codec.mbt",
+    "pub fn read(bytes : BytesView) -> Array[@archivefs.Member] raise {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/tee",
+  "version": "0.2.7",
+  "sha256": "e3a49cd453228c5d0631db5b76194f4ca5bd2c525c5996713877859b2f3d0bdc",
+  "read_files": 6,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/test",
+  "version": "0.2.9",
+  "sha256": "8eacb2a02cd54186dd43d6916d7d922236ae4ce0afc2f630d4cb4c13e4fb4d4b",
+  "read_files": 8,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/touch",
+  "version": "0.2.7",
+  "sha256": "d60350537a069d3a5b2190abc1067608c3294d5564eaea17c2a826593728c6f0",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/tput",
+  "version": "0.1.0",
+  "sha256": "df43389949cb4cc7bc418f1039541b3a5837614285162be44cf15548e0679edb",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/tr",
+  "version": "0.2.8",
+  "sha256": "9e1876acafea414baac6b156de8b75b740e1d12ad314e906609da36939f039d2",
+  "read_files": 8,
+  "examples": [
+   [
+    "internal/sets/sets.mbt",
+    "pub fn expand_set_details("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/tree",
+  "version": "0.1.9",
+  "sha256": "ba8c502c012d6bfbad1b91808e40ac9c62c14233069360f3b9f9b25068fcae77",
+  "read_files": 12,
+  "examples": [
+   [
+    "internal/pattern/pattern.mbt",
+    "pub fn compile_pattern(value : String, ignore_case : Bool) -> Pattern {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/true",
+  "version": "0.2.6",
+  "sha256": "6a091c3753337c80632ea8430ff54085a96f14130dddb27f7cf568bfcd4fe515",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/truncate",
+  "version": "0.1.0",
+  "sha256": "60e3c7c4c3c8ea7c3d90f49dd64c0eefe9c292d6be8aba4f0bfef0213be38549",
+  "read_files": 7,
+  "examples": [
+   [
+    "internal/resize/size.mbt",
+    "pub fn parse(text : String) -> Size raise {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/tty",
+  "version": "0.1.0",
+  "sha256": "3e5615eb086b98506d3ad46d5d33db16058ac5a19bb015483689979c4103ed9f",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/typst",
+  "version": "0.1.4",
+  "sha256": "6d6419afaed9ddce8f0c044e13bda1cb2444a9439fb03a69c8131e8d3d03374c",
+  "read_files": 50,
+  "examples": [
+   [
+    "internal/kit/termcolor.mbt",
+    "pub fn ColorSpec::new() -> ColorSpec {"
+   ],
+   [
+    "internal/kit/watcher/watcher.mbt",
+    "pub fn Watcher::new(output : String?, group : Tasks) -> Watcher {"
+   ],
+   [
+    "internal/kit/codespan.mbt",
+    "pub fn Label::primary("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/uname",
+  "version": "0.1.1",
+  "sha256": "7a965dfba576e190761fa1959781caec0879122347c6657864bfcf01e4ac0383",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/unexpand",
+  "version": "0.1.9",
+  "sha256": "0435df8ad74274cbea36c16bfcf1c12bdf8b239a88a0b4b92be5b791ce75a43f",
+  "read_files": 8,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/uniq",
+  "version": "0.2.10",
+  "sha256": "3267b3023ee291111aa15cce619f94f48afd6fc764ecbaac396af148c8f6fad9",
+  "read_files": 7,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/unlink",
+  "version": "0.1.8",
+  "sha256": "9560afae7991888f135d9e9bb681119757b2d3531faed84eecc5cea206066410",
+  "read_files": 6,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/unzip",
+  "version": "0.1.0",
+  "sha256": "812002d48436402e113a3d65115e92e3bd23134bbfca6800aac4eba037b39e17",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/uptime",
+  "version": "0.1.0",
+  "sha256": "2b166be7e44c60c08e06aa2a2914d4452256fa9603f75b4f579d56528ff6713c",
+  "read_files": 7,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/wc",
+  "version": "0.2.10",
+  "sha256": "f4927ae7135fef4a9f3f6dc6ec48eaab3c4dd740a86b68578587d89714f9368a",
+  "read_files": 8,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/wget",
+  "version": "0.2.10",
+  "sha256": "43c82495c9ff3b68d4993f8176ca1520b504faada1e24228158579973181c4f8",
+  "read_files": 62,
+  "examples": [
+   [
+    "internal/download/cookies.mbt",
+    "pub fn CookieJar::new() -> CookieJar {"
+   ],
+   [
+    "internal/download/errors.mbt",
+    "pub fn retryable_failure(kind : TransferErrorKind, status : Int32?) -> Bool {"
+   ],
+   [
+    "internal/download/types.mbt",
+    "pub fn options("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/which",
+  "version": "0.1.8",
+  "sha256": "84c643a80d2548e62a0025bbc494dd5d3449499d954c74619b75cfaf57a28e21",
+  "read_files": 6,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/whoami",
+  "version": "0.1.0",
+  "sha256": "9ca11631f0110a6f11483bafc35ae726ac6c529f71d8980ae00cf16fa4dd80d1",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/xargs",
+  "version": "0.2.7",
+  "sha256": "1c988024b4653a0f1ac25cc780a8c6ef102c4adff0cbe0ae40e8ed7ccf229c84",
+  "read_files": 11,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/xxd",
+  "version": "0.2.8",
+  "sha256": "b519bad639f02bba118d8e07b45a40a2707b090dcdfd820dbeb623d2e1724686",
+  "read_files": 17,
+  "examples": [
+   [
+    "internal/codec/format.mbt",
+    "pub fn write_hex_byte("
+   ],
+   [
+    "internal/codec/reverse.mbt",
+    "pub fn Decoder::new(style : Style, cols : Int32, base : Int64) -> Decoder {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cli/yes",
+  "version": "0.1.7",
+  "sha256": "5af2996e8cf0be71fbca43f4a1fe29e53d6729e1f980fd5cb80dd867921928b8",
+  "read_files": 6,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/zcat",
+  "version": "0.1.8",
+  "sha256": "a044b0c9636c4ab966bd99867c5cbe5948abb50f30c50b52b15ca203c5419da5",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cli/zip",
+  "version": "0.1.0",
+  "sha256": "4033a48e3165075fdd12f6f3e5dd995f6dca1e7807247e1b3ebe0541d3e5caa2",
+  "read_files": 5,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "cn-cheems/moongraft",
+  "version": "0.1.0",
+  "sha256": "4973036d15d19c06957298171b262031172d9df77fecbb15140d983cc85a3f26",
+  "read_files": 69,
+  "examples": [
+   [
+    "codec.mbt",
+    "pub fn Tree::encode(self : Tree) -> String {"
+   ],
+   [
+    "delta.mbt",
+    "pub fn Plan::output_changes("
+   ],
+   [
+    "drift.mbt",
+    "pub fn Plan::project_drift(self : Plan, current : Tree) -> Array[ProjectDrift] {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cn-wn/moongqlimpact",
+  "version": "0.2.0",
+  "sha256": "d29b1cec13f9ef6a126845f6c2bb64cd0d3bae4d5bb205657faace89961963d1",
+  "read_files": 41,
+  "examples": [
+   [
+    "impact.mbt",
+    "pub fn analyze_upgrade("
+   ],
+   [
+    "reasons.mbt",
+    "pub fn Report::blocks("
+   ],
+   [
+    "report.mbt",
+    "pub fn Report::to_markdown(self : Report) -> String {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "cosettese/batchcontour",
+  "version": "0.22.0",
+  "sha256": "8d667037b511e6b2a2b4c64c5741091934ecc01b62890fe8a83720d43970dffc",
+  "read_files": 61,
+  "examples": [
+   [
+    "actions_history.mbt",
+    "pub fn import_actions_history("
+   ],
+   [
+    "argo_history.mbt",
+    "pub fn import_argo_history("
+   ],
+   [
+    "compare.mbt",
+    "pub fn compare_capacity("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "gmlewis/ray-tracer",
+  "version": "0.10.55",
+  "sha256": "3951f74e49eeb33d4613e271fcfafd9cac115d493ed8d40a5de391d9f29a3927",
+  "read_files": 100,
+  "examples": [
+   [
+    "src/hdr/hdr.mbt",
+    "pub fn RGBE::to_rgb(self : RGBE) -> (Double, Double, Double) {"
+   ],
+   [
+    "src/cli/cli.mbt",
+    "pub fn opt_int("
+   ],
+   [
+    "src/lib/patterns-extra.mbt",
+    "pub fn StripePattern::to_string(self : StripePattern) -> String {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "HYF-ai2006/moondlt",
+  "version": "0.2.1",
+  "sha256": "f9decc2817c7974043fb569473e8e64914e85477dad0004e2228fee33d7d266b",
+  "read_files": 62,
+  "examples": [
+   [
+    "arxml.mbt",
+    "pub fn ArxmlCatalog::new("
+   ],
+   [
+    "bytes.mbt",
+    "pub fn hex_encode(bytes : BytesView) -> String {"
+   ],
+   [
+    "catalog.mbt",
+    "pub fn Source::signature("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "justjavac/string",
+  "version": "0.1.4",
+  "sha256": "d75ef468f5b4cacea07c63dd7a0a638703cab6a7034d5a3668081674d4f04c01",
+  "read_files": 13,
+  "examples": [
+   [
+    "compare.mbt",
+    "pub fn equal(text : StringView, other : StringView) -> Bool {"
+   ],
+   [
+    "transform.mbt",
+    "pub fn split(text : StringView, separator : StringView) -> Iter[StringView] {"
+   ],
+   [
+    "deprecated.mbt",
+    "pub fn from_array(chars : ArrayView[Char]) -> String {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "kent131452777/steimpack",
+  "version": "0.1.0",
+  "sha256": "e6ec019ac3f86655c3d76130956fe4f6ffe8945534538dfa602faa7a018561d3",
+  "read_files": 27,
+  "examples": [
+   [
+    "bridge/bridge.mbt",
+    "pub fn check_split_extras(text : String) -> Unit {"
+   ],
+   [
+    "codec/decode.mbt",
+    "pub fn decode("
+   ],
+   [
+    "codec/encode.mbt",
+    "pub fn encode("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "laplaceliu/tycho",
+  "version": "0.11.0",
+  "sha256": "0716e7ba3d082e11cd5ed8f20cfaa861678d04a366f61cae4e291acb736aad55",
+  "read_files": 10,
+  "examples": [
+   [
+    "pool/frame_ring.mbt",
+    "pub fn FrameRing::new("
+   ],
+   [
+    "pool/rt_pool.mbt",
+    "pub fn RenderTargetPool::new(dev : @tycho.Device) -> RenderTargetPool {"
+   ],
+   [
+    "rhi.mbt",
+    "pub fn CommandBuffer::first_error(self : CommandBuffer) -> String? {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "laplaceliu/tycho_2d",
+  "version": "0.10.0",
+  "sha256": "7099c742582fbce89748254b8c6ff6a24a50654b1d1d634ce499b7423627e51d",
+  "read_files": 22,
+  "examples": [
+   [
+    "display_list.mbt",
+    "pub fn Vertex2D::new("
+   ],
+   [
+    "geometry.mbt",
+    "pub fn Point::new(x : Float, y : Float) -> Point {"
+   ],
+   [
+    "tessellate.mbt",
+    "pub fn flatten_path_contours("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "laplaceliu/tycho_3d",
+  "version": "0.11.0",
+  "sha256": "dac535d1e506776c033db383df637ed6f8e318377aeca37b4114fd20834cce1f",
+  "read_files": 27,
+  "examples": [
+   [
+    "environment.mbt",
+    "pub fn procedural_environment_cubemap("
+   ],
+   [
+    "camera.mbt",
+    "pub fn Camera::perspective("
+   ],
+   [
+    "controls.mbt",
+    "pub fn OrbitCamera::new("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "laplaceliu/tycho_dx12",
+  "version": "0.1.0",
+  "sha256": "361fcab6195b2a99c17e1d9e7cdd52a8e788f04ed299ae6df190dbc6fa87bd3b",
+  "read_files": 6,
+  "examples": [
+   [
+    "dx12.mbt",
+    "pub fn available() -> Bool {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "laplaceliu/tycho_geometry",
+  "version": "0.11.0",
+  "sha256": "89ee6fdfc62e0856249c3305a14ea935404a5799fc7edcf49de6ca1ad6329542",
+  "read_files": 22,
+  "examples": [
+   [
+    "edges.mbt",
+    "pub fn edges(mesh : MeshData, threshold_angle? : Float = 1.0) -> LineData {"
+   ],
+   [
+    "extrude.mbt",
+    "pub fn ExtrudeOptions::new("
+   ],
+   [
+    "shape.mbt",
+    "pub fn Shape2D::new("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "laplaceliu/tycho_image",
+  "version": "0.9.0",
+  "sha256": "1c66d14d0dca16d710f37c4ed338491cdd348c3c74bf21e72d9c5f3c80fe4603",
+  "read_files": 14,
+  "examples": [
+   [
+    "image.mbt",
+    "pub fn Image::new("
+   ],
+   [
+    "stbi_core.mbt",
+    "pub fn StbiOptions::default() -> StbiOptions {"
+   ],
+   [
+    "stbi_zlib.mbt",
+    "pub fn stbi_zlib_decode(data : Bytes) -> Bytes? {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "laplaceliu/tycho_math",
+  "version": "0.10.0",
+  "sha256": "ca54e736c713e2c2534fd377ab9f9d7df98330489c14c8fee9e0dcba859b1c65",
+  "read_files": 23,
+  "examples": [
+   [
+    "quat.mbt",
+    "pub fn Quat::identity() -> Quat {"
+   ],
+   [
+    "affine2.mbt",
+    "pub fn Affine2::identity() -> Affine2 {"
+   ],
+   [
+    "mat2.mbt",
+    "pub fn Mat2::identity() -> Mat2 {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "laplaceliu/tycho_shader",
+  "version": "0.9.0",
+  "sha256": "0c2057aa919818d131f9fe484436a490c8ede95b54177c9fc761c915e733d30b",
+  "read_files": 5,
+  "examples": [
+   [
+    "shader.mbt",
+    "pub fn ShaderStage::code(self : ShaderStage) -> UInt32 {"
+   ],
+   [
+    "reflect.mbt",
+    "pub fn reflect_spirv(spv : FixedArray[UInt32]) -> SpirvReflection {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "laplaceliu/tycho_ui",
+  "version": "0.10.0",
+  "sha256": "029b5c492707c1d4aa73fd73c002d265032c01f5c2a25cb66f856e67416e1431",
+  "read_files": 14,
+  "examples": [
+   [
+    "widgets_controls.mbt",
+    "pub fn divider("
+   ],
+   [
+    "render_object.mbt",
+    "pub fn RenderNode::layout(self : RenderNode, constraints : BoxConstraints) -> @g2d.Size {"
+   ],
+   [
+    "layout.mbt",
+    "pub fn BoxConstraints::new("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "laplaceliu/tycho_vulkan",
+  "version": "0.8.0",
+  "sha256": "193b2b3b69d691c6631c9afde062d471caa1284bd71ec7e8992c37d4780806b9",
+  "read_files": 7,
+  "examples": [
+   [
+    "dispatch.mbt",
+    "pub fn InstanceFn::load(inst : VkInstance) -> InstanceFn {"
+   ],
+   [
+    "structs.mbt",
+    "pub fn cstr(s : String) -> UInt64 { let b = @utf8.encode(s); cstr_ffi(b, b.length()) }"
+   ],
+   [
+    "types.mbt",
+    "pub fn VkInstance::null() -> VkInstance { VkInstance::null_ffi() }"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "laplaceliu/tycho_window",
+  "version": "0.9.0",
+  "sha256": "98501ea1d64680e254e10d4c700ffaac116f9ce4fa353d0d9750b3857f796c91",
+  "read_files": 8,
+  "examples": [
+   [
+    "window.mbt",
+    "pub fn KeyCode::from_keysym(sym : Int) -> KeyCode {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "LilaLola67/moonnats",
+  "version": "0.3.6",
+  "sha256": "c6ce23364b6b2e0d0ff64807a1d68323304e52553394f3ecddb18ef1c73abb7c",
+  "read_files": 62,
+  "examples": [
+   [
+    "auth/auth.mbt",
+    "pub fn UserKey::from_seed(encoded : String) -> UserKey raise {"
+   ],
+   [
+    "auth/credentials.mbt",
+    "pub fn Credentials::parse(text : String) -> Credentials raise {"
+   ],
+   [
+    "client/client.mbt",
+    "pub fn Options::new("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "mldong/jeeflow-core",
+  "version": "0.1.77",
+  "sha256": "68d39e8646bd91f3282d636f27d96e5aea4c40dd465346084eacc1f12709a245",
+  "read_files": 89,
+  "examples": [
+   [
+    "metadata/metadata.mbt",
+    "pub fn DictItem::value(self : DictItem) -> String {"
+   ],
+   [
+    "id_gen/id_gen.mbt",
+    "pub fn DefaultIdGenerator::new(worker_id : Int64) -> DefaultIdGenerator {\r"
+   ],
+   [
+    "memory/memory.mbt",
+    "pub fn MemoryRepository::new() -> MemoryRepository {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "mldong/jeeflow-facade",
+  "version": "0.1.77",
+  "sha256": "76f3a172339f38787f36e874745976f53c337abefd9805a84402c83c84791f48",
+  "read_files": 43,
+  "examples": [
+   [
+    "stats.mbt",
+    "pub fn parse_epoch_secs(s : String) -> Int64? {"
+   ],
+   [
+    "facade.mbt",
+    "pub fn facade_parse_m_filters(args : Map[String, Json]) -> Array[@model.QueryFilter] {\r"
+   ],
+   [
+    "args.mbt",
+    "pub fn define_row_to_json(r : @model.DefineRow) -> Json {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "mldong/jeeflow-persist",
+  "version": "0.1.77",
+  "sha256": "af47da1ee4ce3cb433bdd902b7440525a1205cdb78393f43736f63d3601231b6",
+  "read_files": 12,
+  "examples": [
+   [
+    "writer_mem.mbt",
+    "pub fn InMemoryTableWriter::new() -> InMemoryTableWriter {"
+   ],
+   [
+    "persist.mbt",
+    "pub fn storage_type_of(v : Json) -> StorageType {"
+   ],
+   [
+    "meta_writer.mbt",
+    "pub fn MetaTableWriter::make("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "mldong/jeeflow-repository-mysql",
+  "version": "0.1.77",
+  "sha256": "bce49d626ada4adb4d0560bb2668d01721bc31d1edc35c64608005f3c55e80e6",
+  "read_files": 18,
+  "examples": [
+   [
+    "repo/repository_page.mbt",
+    "pub fn instance_select_columns() -> String {\r"
+   ],
+   [
+    "repo/tx.mbt",
+    "pub fn MysqlRepository::new_request(self : MysqlRepository) -> MysqlRepository {\r"
+   ],
+   [
+    "repo/persist_writer.mbt",
+    "pub fn MysqlTableWriter::from_repo(repo : MysqlRepository) -> MysqlTableWriter {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "Novanke/cairndom",
+  "version": "0.8.25",
+  "sha256": "9009acd555b93f6defa0d8bc31d62a8a2136378ac70191a7614490bd8c95266c",
+  "read_files": 62,
+  "examples": [
+   [
+    "analysis.mbt",
+    "pub fn analyze(input : Graph) -> Analysis raise GraphError {"
+   ],
+   [
+    "analysis_snapshot.mbt",
+    "pub fn prepare_analysis(graph : Graph) -> AnalysisSnapshot raise GraphError {"
+   ],
+   [
+    "control_witness.mbt",
+    "pub fn control_dependence_witnesses("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "Noverberrain/moonrdb",
+  "version": "0.3.0",
+  "sha256": "eb9bb858e69e8ce801af3109a085c9ff15af61db5a536b3cd029280d97e27cc5",
+  "read_files": 70,
+  "examples": [
+   [
+    "internal/cli/args.mbt",
+    "pub fn usage() -> String {"
+   ],
+   [
+    "internal/cli/report.mbt",
+    "pub fn inspect_report(snapshot : @moonrdb.Snapshot) -> String {"
+   ],
+   [
+    "internal/cli/stats.mbt",
+    "pub fn stats_report("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "PingGuoMiaoMiao/moondraw",
+  "version": "0.7.0",
+  "sha256": "44bfd4ac598b686df85c5ee5a02985f1eb1173d219a71fc79aabf2e01ba25837",
+  "read_files": 43,
+  "examples": [
+   [
+    "src/app/app.mbt",
+    "pub fn persist() -> Unit {"
+   ],
+   [
+    "src/app/arrange.mbt",
+    "pub fn distribute_h(app : App) -> Bool {"
+   ],
+   [
+    "src/app/docs.mbt",
+    "pub fn doc_count() -> Int {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "q2316367743/moonsearch",
+  "version": "0.2.0",
+  "sha256": "40509fcd5c1ca14656f07112a3081ff89f139ccbb7130db5c60a86c040a1e6c1",
+  "read_files": 155,
+  "examples": [
+   [
+    "src/util/category.mbt",
+    "pub fn TypeCategory::all() -> Array[TypeCategory] {"
+   ],
+   [
+    "src/util/path.mbt",
+    "pub fn join_path(parent : BytesView, name : BytesView) -> Bytes {"
+   ],
+   [
+    "src/util/time.mbt",
+    "pub fn DateSpan::new(start : Int64, end : Int64) -> DateSpan {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "Sidney-sunny/beanstalkd",
+  "version": "0.1.1",
+  "sha256": "9209ac71c639de6f1362521bc6253df91a4df30e8c16477c56cb93d750807f88",
+  "read_files": 40,
+  "examples": [
+   [
+    "client/session.mbt",
+    "pub fn Session::new("
+   ],
+   [
+    "node_client/client.mbt",
+    "pub fn Client::is_open(self : Client) -> Bool {"
+   ],
+   [
+    "node_client/tubes.mbt",
+    "pub fn Client::watching_count(self : Client) -> UInt64 {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "thy1016/moonanthos",
+  "version": "0.0.57",
+  "sha256": "65a216e0e3d5b422430ee5d686c2824bf44e98464ccd78b0edccb8953f28d2f1",
+  "read_files": 26,
+  "examples": [
+   [
+    "anthos/rdf_emit.mbt",
+    "pub fn to_turtle(forms : Array[ErlAst]) -> String {"
+   ],
+   [
+    "anthos/parser.mbt",
+    "pub fn parse_module(src : String) -> Array[ErlAst] raise LangError {"
+   ],
+   [
+    "anthos/lexer.mbt",
+    "pub fn lex(src : String) -> Lexed raise LangError {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "unmbt/moon-bump",
+  "version": "0.2.0",
+  "sha256": "5ce06f5ebda702d98fa052e5acc5e04c92ddb90917d944df42d6ad8a28ce61f0",
+  "read_files": 61,
+  "examples": [
+   [
+    "internal/workflow/workflow.mbt",
+    "pub fn resolve_version("
+   ],
+   [
+    "internal/model/types.mbt",
+    "pub fn Options::default() -> Options {"
+   ],
+   [
+    "internal/model/version.mbt",
+    "pub fn ReleaseType::to_string(self : ReleaseType) -> String {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "unmbt/moon-manifest",
+  "version": "0.4.0",
+  "sha256": "b4f161a02cab0a3083777e96112a5161bc4cf075e2dcb40e74804c469d5dfbbb",
+  "read_files": 9,
+  "examples": [
+   [
+    "edits.mbt",
+    "pub fn Document::apply_edits("
+   ],
+   [
+    "manifest.mbt",
+    "pub fn parse(kind : Kind, source : String, path? : String) -> Document {"
+   ],
+   [
+    "queries.mbt",
+    "pub fn Document::string_field(self : Document, key : String) -> LocatedString? {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "unmbt/moonset",
+  "version": "0.4.1",
+  "sha256": "20916f3358321374cb8963100e5fbb124264d707cc254716aed14fbc16a0f45d",
+  "read_files": 143,
+  "examples": [
+   [
+    "fixtures/external-moonbit-api/main.mbt",
+    "pub fn fixture_api_version() -> String {"
+   ],
+   [
+    "executor/tag.mbt",
+    "pub fn TagOptions::new("
+   ],
+   [
+    "executor/doctor.mbt",
+    "pub fn DoctorCheck::to_json(self : DoctorCheck) -> Json {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "unmbt/test-moonset-cli",
+  "version": "0.1.1",
+  "sha256": "d107cf8730356b57deebe12a0b217ec6bdaa5be199207f39c048234e5d176c48",
+  "read_files": 3,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "unmbt/test-moonset-core",
+  "version": "0.1.1",
+  "sha256": "95d1225b411f313930c31b76113f00144ed2a275033fdfc756d069f78a3316df",
+  "read_files": 20,
+  "examples": [
+   [
+    "lib.mbt",
+    "pub fn greet(name : String) -> String {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "vectie/lepusa",
+  "version": "0.1.7",
+  "sha256": "acbf8a362ac1f719b4143d593e6d794ae1b49d5514e658d0026a57f7103c905d",
+  "read_files": 297,
+  "examples": [
+   [
+    "capability_policy.mbt",
+    "pub fn CapabilityDecision::allowed(self : CapabilityDecision) -> Bool {"
+   ],
+   [
+    "runtime_audit.mbt",
+    "pub fn RuntimeAuditSeverity::name(self : RuntimeAuditSeverity) -> String {"
+   ],
+   [
+    "bundle_distribution.mbt",
+    "pub fn SigningConfig::new("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "vectie/moonleaf",
+  "version": "0.1.53",
+  "sha256": "1028b0d52a0310dd3b8fcd9b978fef9d81affc432e5ce1bcc61f04cd7929682f",
+  "read_files": 313,
+  "examples": [
+   [
+    "xls/read.mbt",
+    "pub fn read(bytes : FixedArray[Byte]) -> @scene.Workbook raise XlsError {"
+   ],
+   [
+    "opc/package.mbt",
+    "pub fn normalize_part_name(name : String) -> String {"
+   ],
+   [
+    "opc/types.mbt",
+    "pub fn PackageError::to_string(self : PackageError) -> String {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "vectie/moonlib",
+  "version": "0.1.24",
+  "sha256": "1a651d56d27783e873128f6f52aa521956d1e72d04681c28b3005a44276bef46",
+  "read_files": 126,
+  "examples": [
+   [
+    "errno/errno.mbt",
+    "pub fn get() -> Int32 {"
+   ],
+   [
+    "pipeline/cognition.mbt",
+    "pub fn CognitionGapKind::id(self : CognitionGapKind) -> String {"
+   ],
+   [
+    "pipeline/authority.mbt",
+    "pub fn AuthorityClass::id(self : AuthorityClass) -> String {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "vicTop-cw/vsql-mbt",
+  "version": "0.1.0",
+  "sha256": "df0c40b694ffac289cdb75ec672eed8050149f218a0081b2d4707cf7279785f5",
+  "read_files": 40,
+  "examples": [
+   [
+    "adapters/mcp/mcp.mbt",
+    "pub fn initialize_response(id : Int32) -> String {"
+   ],
+   [
+    "analyze/analyze.mbt",
+    "pub fn PassThroughReport::PassThroughReport("
+   ],
+   [
+    "analyze/deps.mbt",
+    "pub fn DepEdge::DepEdge("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "walkzzz/image.codec",
+  "version": "0.1.37",
+  "sha256": "e022d70cb3b40e789a8381e977380eaf65a76eb90e0347e556e9a031785b2158",
+  "read_files": 248,
+  "examples": [
+   [
+    "barcode/barcode_decode.mbt",
+    "pub fn barcode_default_config() -> BarcodeConfig {"
+   ],
+   [
+    "barcode/linear_barcodes.mbt",
+    "pub fn decode_code128("
+   ],
+   [
+    "barcode/qr_decode.mbt",
+    "pub fn decode_qrcode_full("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "walkzzz/image.commerce",
+  "version": "0.1.37",
+  "sha256": "e7da83d77aa1b4196bbd65470f93422e1129a199cd0d79ee836f1e90ea595829",
+  "read_files": 3,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "walkzzz/image.core",
+  "version": "0.1.37",
+  "sha256": "28ec6f49dcfb4bfac11753231865088686d70b05334363a4f6b1a437069b006c",
+  "read_files": 20,
+  "examples": [
+   [
+    "safe_math/safe_math.mbt",
+    "pub fn safe_mul("
+   ],
+   [
+    "testgen/barcode.mbt",
+    "pub fn render_code39("
+   ],
+   [
+    "testgen/exif.mbt",
+    "pub fn build_exif_jpeg() -> Bytes {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "walkzzz/image.doc",
+  "version": "0.1.37",
+  "sha256": "42d58deb056ec6e02bd993cb02d2ab9eeb0936c2822e4205c97da231dfa9707d",
+  "read_files": 3,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "walkzzz/image.domain",
+  "version": "0.1.37",
+  "sha256": "1f17d456c7036edce52a7019a76325c93da5748c3704fe31b0f776fc1be6c0c6",
+  "read_files": 145,
+  "examples": [
+   [
+    "agent_kit/agent_compiler.mbt",
+    "pub fn compile(intents : Array[Intent]) -> @imgir.IRPipeline {"
+   ],
+   [
+    "agent_kit/agent_intent.mbt",
+    "pub fn Intent::to_string(self : Intent) -> String {"
+   ],
+   [
+    "agent_kit/agent_kit.mbt",
+    "pub fn nl_process("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "walkzzz/image.mbt",
+  "version": "0.1.37",
+  "sha256": "737be1585703df71430c90824a5a19efa783f345a9451c6bd4f2ee8d25569556",
+  "read_files": 1031,
+  "examples": [
+   [
+    "all/all.mbt",
+    "pub fn region("
+   ],
+   [
+    "image.codec/barcode/barcode_decode.mbt",
+    "pub fn barcode_default_config() -> BarcodeConfig {"
+   ],
+   [
+    "image.codec/barcode/linear_barcodes.mbt",
+    "pub fn decode_code128("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "walkzzz/image.media",
+  "version": "0.1.37",
+  "sha256": "1b750fdada772cbc40565952c2a51d7f686807cf7bba2129935a99b7b1a0378e",
+  "read_files": 3,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "walkzzz/image.photography",
+  "version": "0.1.37",
+  "sha256": "23ece1f25c0fa95dd8544c36b348f6e4d0958d5f595d6155ce00b53f87c118f5",
+  "read_files": 59,
+  "examples": [
+   [
+    "advanced_imaging/advanced_imaging.mbt",
+    "pub fn create_default_advanced_imaging_config("
+   ],
+   [
+    "compression/image_compression.mbt",
+    "pub fn create_default_compression_config() -> CompressionConfig {"
+   ],
+   [
+    "computational_imaging/computational_imaging.mbt",
+    "pub fn create_default_lightfield_camera() -> LightFieldCameraParams {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "walkzzz/image.pro",
+  "version": "0.1.37",
+  "sha256": "701b7315048811f2b43aafd272c97001fd269eed322440258ae77c9aa54a1386",
+  "read_files": 3,
+  "examples": [],
+  "hits": []
+ },
+ {
+  "module": "walkzzz/image.process",
+  "version": "0.1.37",
+  "sha256": "06a6e825fa706f87b134f95ea767856a08cf9ddb2d16138abdaea3b36888ec25",
+  "read_files": 280,
+  "examples": [
+   [
+    "color/adaptive_threshold.mbt",
+    "pub fn adaptive_threshold_mean("
+   ],
+   [
+    "color/adaptive_threshold_16f.mbt",
+    "pub fn adaptive_threshold_mean_16("
+   ],
+   [
+    "color/clahe.mbt",
+    "pub fn clahe("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "walkzzz/image.vision",
+  "version": "0.1.37",
+  "sha256": "d7641b81f51d4b5622ddfb9064b5070c79017cc378c437884f2238e75f03f3b6",
+  "read_files": 233,
+  "examples": [
+   [
+    "aoci/aoci_budget.mbt",
+    "pub fn ContextBudget::make(quota : Int32) -> ContextBudget {"
+   ],
+   [
+    "aoci/aoci_builder.mbt",
+    "pub fn build_index(symbols : Array[SymbolCoord]) -> SymbolIndex {"
+   ],
+   [
+    "aoci/aoci_index.mbt",
+    "pub fn SymbolIndex::make(symbols : Array[SymbolCoord]) -> SymbolIndex {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wdgodghl/moonantlr",
+  "version": "0.2.0",
+  "sha256": "5c082e7ed1a299615b773ff4027ec992a8735baebdb857a37c081a48a737e298",
+  "read_files": 1067,
+  "examples": [
+   [
+    "atn.mbt",
+    "pub fn deserialize(data : Array[Int32]) -> Atn raise RuntimeError {"
+   ],
+   [
+    "context.mbt",
+    "pub fn RuleContext::to_tree(self : RuleContext) -> ParseTree {"
+   ],
+   [
+    "csharp/lexer.mbt",
+    "pub fn tokenize("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wdgodghl/moonwren",
+  "version": "0.10.0",
+  "sha256": "9c78e927272034ffeb2be7aca9065f63e7732b9f509fd77c501d22b6738dfc71",
+  "read_files": 115,
+  "examples": [
+   [
+    "ast.mbt",
+    "pub fn Expr::span(self : Expr) -> SourceSpan {"
+   ],
+   [
+    "async_scheduler.mbt",
+    "pub fn VmScheduler::snapshot_request("
+   ],
+   [
+    "async_task.mbt",
+    "pub fn VmAsyncRequest::value(self : VmAsyncRequest) -> Value {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui",
+  "version": "0.10.3",
+  "sha256": "a57f3044370ba8c8cdb1a658d36c964f408aa8f21635ee90c17bdbc86cf4760a",
+  "read_files": 809,
+  "examples": [
+   [
+    "core/text_layout.mbt",
+    "pub fn TextLayoutInput::new("
+   ],
+   [
+    "core/modifier_semantics.mbt",
+    "pub fn ViewSemanticsInfo::overlaying("
+   ],
+   [
+    "core/custom_layout.mbt",
+    "pub fn ChildLayoutInfo::new("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_3d",
+  "version": "0.10.3",
+  "sha256": "fc0218f9577e008cc6628e015bacc184e9cc71be8d6567a6649675032bacb0c0",
+  "read_files": 17,
+  "examples": [
+   [
+    "animation.mbt",
+    "pub fn AnimationKeyframe::new("
+   ],
+   [
+    "render/protocol.mbt",
+    "pub fn ThreeDRendererDescriptor::new("
+   ],
+   [
+    "gltf_loader.mbt",
+    "pub fn load_gltf_scene("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_3d_physics",
+  "version": "0.10.3",
+  "sha256": "307c1d7a0126121c882eddb4b181d7864a1cf71d9c9e6e880c55fae258cc83ae",
+  "read_files": 2,
+  "examples": [
+   [
+    "world.mbt",
+    "pub fn BodyId::new(value : Int64) -> BodyId {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_3d_physics_rapier",
+  "version": "0.10.3",
+  "sha256": "e671bfa8baec9d8903a7c8d0911046a67cdaac06c9481ada90133e210cd6ad77",
+  "read_files": 2,
+  "examples": [
+   [
+    "provider.mbt",
+    "pub fn backend_id() -> String {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_3d_xr",
+  "version": "0.10.3",
+  "sha256": "71195434607962a7cb2f1d05940105c8e759901d9c252eb2cb8f6df4495eefa5",
+  "read_files": 3,
+  "examples": [
+   [
+    "xr.mbt",
+    "pub fn XrView::new("
+   ],
+   [
+    "providers.mbt",
+    "pub fn webxr_descriptor() -> XrProviderDescriptor {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_agent",
+  "version": "0.10.3",
+  "sha256": "54931425ea2b9b444da47290d8087f045dcc9788887f3edfaecf8e01ccb46af8",
+  "read_files": 6,
+  "examples": [
+   [
+    "host.mbt",
+    "pub fn RuntimeAgentHost::new(runtime : @runtime.AppRuntime) -> RuntimeAgentHost {"
+   ],
+   [
+    "schema.mbt",
+    "pub fn AgentReadError::code(self : AgentReadError) -> String {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_agent_mcp",
+  "version": "0.10.3",
+  "sha256": "bcadb4d677caf0e432ea6ae1de8cf164505c213782c5b90a51eb626dbcd8a838",
+  "read_files": 5,
+  "examples": [
+   [
+    "router.mbt",
+    "pub fn rpc_error(id : Json, code : Int32, message : String) -> Json {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_cli",
+  "version": "0.10.3",
+  "sha256": "ff5f1d68cbf48c82461e37d6dc5c44bdd99068548b099d17121066e4315399ce",
+  "read_files": 87,
+  "examples": [
+   [
+    "cli.mbt",
+    "pub fn run_cli(args : Array[String], cwd : String) -> CliOutcome {"
+   ],
+   [
+    "scaffold_plan/manifest.mbt",
+    "pub fn ProjectManifest::to_json_text(self : ProjectManifest) -> String {"
+   ],
+   [
+    "scaffold_plan/model.mbt",
+    "pub fn HostPlatform::name(self : HostPlatform) -> String {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_devtools",
+  "version": "0.10.3",
+  "sha256": "a9f5edd485131a0ce324ec7d5c05f528eaed669fa695b81bd97815fc574180e4",
+  "read_files": 16,
+  "examples": [
+   [
+    "devtools.mbt",
+    "pub fn InspectorReport::from_snapshot("
+   ],
+   [
+    "protocol/protocol.mbt",
+    "pub fn DevtoolsDocument::new("
+   ],
+   [
+    "publish/publish.mbt",
+    "pub fn DevtoolsPublisher::new("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_i18n",
+  "version": "0.10.3",
+  "sha256": "8b86b1ef3abf884eeaa4421151f2c2fbb947841c397ce626140d3d0b0f5b45e5",
+  "read_files": 11,
+  "examples": [
+   [
+    "translator.mbt",
+    "pub fn Translator::new("
+   ],
+   [
+    "date_format.mbt",
+    "pub fn CalendarDate::new("
+   ],
+   [
+    "plural.mbt",
+    "pub fn PluralCategory::key(self : PluralCategory) -> String {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_markdown",
+  "version": "0.10.3",
+  "sha256": "90c7579955cf0c2addb4a9d0ddc83c6cfcca1e1cea7b4ba35e7e2515395b1ece",
+  "read_files": 19,
+  "examples": [
+   [
+    "editor_menu.mbt",
+    "pub fn markdown_editor_surface_menu_items("
+   ],
+   [
+    "palette.mbt",
+    "pub fn markdown_format_palette_items() -> Array[MarkdownPaletteItem] {"
+   ],
+   [
+    "html_export.mbt",
+    "pub fn markdown_html_document("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_metal_renderer",
+  "version": "0.10.3",
+  "sha256": "9213e70fafe0bc213767ca58eac670b3de435f506192e05b35c74e5d35061c69",
+  "read_files": 26,
+  "examples": [
+   [
+    "capabilities.mbt",
+    "pub fn metal_feature_capabilities() -> Array["
+   ],
+   [
+    "binding_factory.mbt",
+    "pub fn metal(text_engine~ : NativeTextEngine) -> @render.RendererProvider {"
+   ],
+   [
+    "metal_smoke.mbt",
+    "pub fn metal_text_smoke(text_engine~ : NativeTextEngine) -> Unit {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_p5",
+  "version": "0.10.3",
+  "sha256": "49130ac38bed481170766119353a3176f76fa60591dcd141227e402a166b6090",
+  "read_files": 23,
+  "examples": [
+   [
+    "file_ports.mbt",
+    "pub fn FilePorts::new("
+   ],
+   [
+    "path.mbt",
+    "pub fn Path::new() -> Path {"
+   ],
+   [
+    "image_filters.mbt",
+    "pub fn Image::filter(self : Image, filter : Filter) -> Unit {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_richtext",
+  "version": "0.10.3",
+  "sha256": "60cd958801d964211837f737a907ecac070065dbe5472d5e24e8d962d11cb0cf",
+  "read_files": 99,
+  "examples": [
+   [
+    "markdown_editor_target.mbt",
+    "pub fn MarkdownEditorTarget::has_openable_target("
+   ],
+   [
+    "editor_source_mapping.mbt",
+    "pub fn MarkdownEditorSnapshot::parse(source : String) -> MarkdownEditorSnapshot {"
+   ],
+   [
+    "editor_model.mbt",
+    "pub fn markdown_editor_text_length(source : String) -> Int32 {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_skia",
+  "version": "0.10.3",
+  "sha256": "7c94471781a6cb83c29af9d9dc2f60cca35527518ba035e531402e327aef79e0",
+  "read_files": 126,
+  "examples": [
+   [
+    "text_layout.mbt",
+    "pub fn TextDirection::is_left_to_right(self : TextDirection) -> Bool {"
+   ],
+   [
+    "color_filter_descriptors.mbt",
+    "pub fn ColorFilterDescriptor::matrix("
+   ],
+   [
+    "text_font_descriptors.mbt",
+    "pub fn FontStyleRequest::new("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_skia_renderer",
+  "version": "0.10.3",
+  "sha256": "69a19649e436a42f329d3654415335ee77cdf150e93d9fb17991f8a15c680263",
+  "read_files": 45,
+  "examples": [
+   [
+    "native_gpu_policy.mbt",
+    "pub fn SkiaSurfaceRoute::is_gpu(self : SkiaSurfaceRoute) -> Bool {"
+   ],
+   [
+    "binding_factory.mbt",
+    "pub fn raster("
+   ],
+   [
+    "renderer_image.mbt",
+    "pub fn skia_image_load_completion("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_sun",
+  "version": "0.10.3",
+  "sha256": "ee1c1bf16a9977f10a59d35622acb1794b65365cb05d48c917a0c7eb8b304807",
+  "read_files": 143,
+  "examples": [
+   [
+    "softbuffer/ffi.mbt",
+    "pub fn macos_presenter_passthrough_ready() -> Bool {"
+   ],
+   [
+    "softbuffer/surface.mbt",
+    "pub fn NativeSurface::new("
+   ],
+   [
+    "renderer/render_pipeline_builders.mbt",
+    "pub fn RenderPipeline::new() -> RenderPipeline {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_sun_renderer",
+  "version": "0.10.3",
+  "sha256": "88b66b0a3826bb00f416b37fd8d7cf5586a38bd7a2e222724a284711b6bc73be",
+  "read_files": 45,
+  "examples": [
+   [
+    "capabilities.mbt",
+    "pub fn sun_feature_status("
+   ],
+   [
+    "renderer_frame.mbt",
+    "pub fn SunRasterRenderer::render_frame("
+   ],
+   [
+    "binding_factory.mbt",
+    "pub fn raster() -> @render.RendererProvider {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_terminal_host",
+  "version": "0.10.3",
+  "sha256": "7c10e5c7bbdaf1ae807b3c0b3e65ca49cf8333eb9abb83401bf33e25bfdbfdff",
+  "read_files": 7,
+  "examples": [
+   [
+    "decode.mbt",
+    "pub fn TerminalDecoder::new() -> TerminalDecoder {"
+   ],
+   [
+    "input_channel.mbt",
+    "pub fn TerminalInput::new("
+   ],
+   [
+    "terminal_host.mbt",
+    "pub fn TerminalExit::describe(self : TerminalExit) -> String {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_text_providers",
+  "version": "0.10.3",
+  "sha256": "ccac0aed13673e89768c36fab13a56aa43ebb8a251fb7d669dd8703309b0760c",
+  "read_files": 14,
+  "examples": [
+   [
+    "cosmic_text/cosmic_text.mbt",
+    "pub fn cosmic_text_engine() -> @native_text.NativeTextEngine {"
+   ],
+   [
+    "coretext/coretext_text.mbt",
+    "pub fn coretext_text_engine() -> @native_text.NativeTextEngine {"
+   ],
+   [
+    "fontconfig/fontconfig_text.mbt",
+    "pub fn fontconfig_text_engine() -> @native_text.NativeTextEngine {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_theme",
+  "version": "0.10.3",
+  "sha256": "bcc9916dac63981c996d1e43a01684796a7a5ac79ac54852ca1e5d96a35cc0d8",
+  "read_files": 47,
+  "examples": [
+   [
+    "primer/theme.mbt",
+    "pub fn preset() -> @common.DesignPreset {"
+   ],
+   [
+    "carbon/theme.mbt",
+    "pub fn preset() -> @common.DesignPreset {"
+   ],
+   [
+    "sickle/theme.mbt",
+    "pub fn SickleStyleMode::label(self : SickleStyleMode) -> String {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_tui",
+  "version": "0.10.3",
+  "sha256": "f3335eec1fb939b7b7a808df4188eb576ff36ea985700368851779b50bc979e1",
+  "read_files": 6,
+  "examples": [
+   [
+    "screen.mbt",
+    "pub fn TermScreen::new(cols : Int32, rows : Int32) -> TermScreen {"
+   ],
+   [
+    "row.mbt",
+    "pub fn TermRow::new(cols : Int32, attrs : CellAttrs) -> TermRow {"
+   ],
+   [
+    "cell.mbt",
+    "pub fn CellAttrs::default() -> CellAttrs {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_tui_renderer",
+  "version": "0.10.3",
+  "sha256": "3b89a32b8ed2d6bc14b02029b1e4ffc0eeb46d2504545b5429164959364e4675",
+  "read_files": 18,
+  "examples": [
+   [
+    "capabilities.mbt",
+    "pub fn tui_feature_status("
+   ],
+   [
+    "binding_factory.mbt",
+    "pub fn ansi("
+   ],
+   [
+    "ansi.mbt",
+    "pub fn sgr(attrs : @tui.CellAttrs) -> String {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_web_renderer",
+  "version": "0.10.3",
+  "sha256": "ab1bbe9de2e63f98855528d3ccd85ec7c3220d950c015440d637f8faa6615efb",
+  "read_files": 22,
+  "examples": [
+   [
+    "canvas2d/binding_factory.mbt",
+    "pub fn canvas() -> @render.RendererProvider {"
+   ],
+   [
+    "canvas2d/renderer.mbt",
+    "pub fn Canvas2DRenderer::new(canvas_id~ : String) -> Canvas2DRenderer {"
+   ],
+   [
+    "canvas2d/renderer_preflight.mbt",
+    "pub fn preflight() -> @render.RendererBackendInfo {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_webview",
+  "version": "0.10.3",
+  "sha256": "7085e11e2c7d1538f1c8474532ac3f928660661b80632a5986d990dd3420edf9",
+  "read_files": 15,
+  "examples": [
+   [
+    "host/webview.mbt",
+    "pub fn WebViewCommandId::to_wire(self : WebViewCommandId) -> String {"
+   ],
+   [
+    "host/webview_codec.mbt",
+    "pub fn WebViewBridgeEnvelope::event("
+   ],
+   [
+    "host/webview_controller.mbt",
+    "pub fn WebViewHost::new() -> WebViewHost {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "wzzc-dev/moui_wgpu_renderer",
+  "version": "0.10.3",
+  "sha256": "a54fd76c974b5f51822901b108f189a8e1bfd9cb69e3ce2d07b8901fd084e022",
+  "read_files": 25,
+  "examples": [
+   [
+    "binding_factory.mbt",
+    "pub fn native("
+   ],
+   [
+    "renderer.mbt",
+    "pub fn backend_info() -> @render.RendererBackendInfo {"
+   ],
+   [
+    "surface.mbt",
+    "pub fn HostWgpuSurface::new("
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "yiii0012/mooniperf",
+  "version": "0.1.4",
+  "sha256": "31e12aae6bc1d9d9542b379a087fbff8d234f0ebe82a48900be55863d9a48304",
+  "read_files": 26,
+  "examples": [
+   [
+    "ctl/cookie.mbt",
+    "pub fn new_cookie() -> Bytes {"
+   ],
+   [
+    "ctl/datagram.mbt",
+    "pub fn udp_connect_msg() -> Bytes {"
+   ],
+   [
+    "ctl/frame.mbt",
+    "pub fn encode_json_message(json : @json.Json) -> Bytes {"
+   ]
+  ],
+  "hits": []
+ },
+ {
+  "module": "zhanshishan/liwenfuel",
+  "version": "0.1.1",
+  "sha256": "fa78f694dc4673cc7a6415b6567965120594aaf0eee70e1f3a87768afd808816",
+  "read_files": 141,
+  "examples": [
+   [
+    "cmd/liwenfuel/config.mbt",
+    "pub fn build_config(opts : Opts) -> @instrument.Config raise UsageError {"
+   ],
+   [
+    "cmd/liwenfuel/v8_script.mbt",
+    "pub fn v8_exec_script(stage_dir : String) -> String {"
+   ],
+   [
+    "cmd/liwenfuel/io.mbt",
+    "pub fn is_directory(path : String) -> Bool {"
+   ]
+  ],
+  "hits": []
+ }
+]

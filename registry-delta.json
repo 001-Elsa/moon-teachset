@@ -1,0 +1,962 @@
+{
+  "count": 4108,
+  "sha256": "22a1baceb924bf5edc1b022b8ca2b77f3703751b2a874b4b971fdab2aa5f9bbe",
+  "changed": [
+    [
+      "0717lee/moonav1",
+      "0.2.3",
+      "Pure MoonBit AV1 and AVIF decoder for native, JavaScript, and WebAssembly GC."
+    ],
+    [
+      "0717lee/moonflac",
+      "0.2.4",
+      "Pure MoonBit FLAC encoding and decoding for native, JavaScript and WebAssembly GC"
+    ],
+    [
+      "0717lee/pixelforge",
+      "0.20.5",
+      "Pure MoonBit image processing library with filters, morphology, color-space operations, affine transforms, drawing, compositing, PNG/GIF/QOI/BMP codecs, TIFF and lossless WebP decoding, and JPEG/WebP encoding adapters. Backend-agnostic (js, wasm-gc, native) with a browser Playground."
+    ],
+    [
+      "1123Javayanglei/vscode-chat-proxy",
+      "0.10.2",
+      "Local HTTP proxy that ensures Chat Completions system messages start with the required VSCode AI-assistant sentence"
+    ],
+    [
+      "AlexenderSokolov/moonmetamath",
+      "0.9.2",
+      "Native MoonBit Metamath verification and interactive proof execution, with CLI and browser tools."
+    ],
+    [
+      "Atman-Angle/fuelguard-codec",
+      "0.1.1",
+      "FuelGuard's MoonBit 1.0 RC compatible WebAssembly codec subset"
+    ],
+    [
+      "Atman-Angle/moonwasm-fuelguard",
+      "0.2.2",
+      "Build-time fuel metering and resource guards for MoonBit WebAssembly modules"
+    ],
+    [
+      "cli/awk",
+      "0.1.0",
+      "awk command for MoonX."
+    ],
+    [
+      "cli/base32",
+      "0.1.9",
+      "base32 command for MoonX."
+    ],
+    [
+      "cli/base64",
+      "0.2.9",
+      "base64 command for MoonX."
+    ],
+    [
+      "cli/basename",
+      "0.2.7",
+      "basename command for MoonX."
+    ],
+    [
+      "cli/cat",
+      "0.2.9",
+      "cat command for MoonX."
+    ],
+    [
+      "cli/chmod",
+      "0.2.9",
+      "chmod command for MoonX."
+    ],
+    [
+      "cli/cksum",
+      "0.1.9",
+      "cksum command for MoonX."
+    ],
+    [
+      "cli/clear",
+      "0.1.0",
+      "Emit the clear sequence from a compiled terminal description."
+    ],
+    [
+      "cli/cmp",
+      "0.2.7",
+      "cmp command for MoonX."
+    ],
+    [
+      "cli/column",
+      "0.1.11",
+      "column command for MoonX."
+    ],
+    [
+      "cli/comm",
+      "0.2.10",
+      "comm command for MoonX."
+    ],
+    [
+      "cli/core",
+      "0.11.10",
+      "Shared runtime core for cli command modules."
+    ],
+    [
+      "cli/cp",
+      "0.2.9",
+      "cp command for MoonX."
+    ],
+    [
+      "cli/csplit",
+      "0.2.8",
+      "csplit command for MoonX."
+    ],
+    [
+      "cli/curl",
+      "0.2.10",
+      "curl command for MoonX."
+    ],
+    [
+      "cli/cut",
+      "0.2.10",
+      "cut command for MoonX."
+    ],
+    [
+      "cli/date",
+      "0.1.8",
+      "date command for MoonX."
+    ],
+    [
+      "cli/df",
+      "0.1.0",
+      "Report selected Linux mount fields for existing paths."
+    ],
+    [
+      "cli/diff",
+      "0.2.8",
+      "diff command for MoonX."
+    ],
+    [
+      "cli/dirname",
+      "0.2.7",
+      "dirname command for MoonX."
+    ],
+    [
+      "cli/du",
+      "0.1.0",
+      "Summarize apparent bytes or inode counts in filesystem trees."
+    ],
+    [
+      "cli/echo",
+      "0.2.6",
+      "echo command for MoonX."
+    ],
+    [
+      "cli/env",
+      "0.2.6",
+      "env command for MoonX."
+    ],
+    [
+      "cli/expand",
+      "0.1.9",
+      "expand command for MoonX."
+    ],
+    [
+      "cli/expr",
+      "0.2.6",
+      "expr command for MoonX."
+    ],
+    [
+      "cli/false",
+      "0.2.6",
+      "false command for MoonX."
+    ],
+    [
+      "cli/find",
+      "0.2.9",
+      "find command for MoonX."
+    ],
+    [
+      "cli/fmt",
+      "0.1.8",
+      "fmt command for MoonX."
+    ],
+    [
+      "cli/fold",
+      "0.1.8",
+      "fold command for MoonX."
+    ],
+    [
+      "cli/free",
+      "0.1.0",
+      "Print Linux system RAM and swap statistics."
+    ],
+    [
+      "cli/grep",
+      "0.3.8",
+      "grep command for MoonX."
+    ],
+    [
+      "cli/groups",
+      "0.1.0",
+      "Print the current process group names on Linux."
+    ],
+    [
+      "cli/gunzip",
+      "0.1.8",
+      "gunzip command for MoonX."
+    ],
+    [
+      "cli/gzip",
+      "0.1.9",
+      "gzip command for MoonX."
+    ],
+    [
+      "cli/head",
+      "0.2.8",
+      "head command for MoonX."
+    ],
+    [
+      "cli/hexdump",
+      "0.1.8",
+      "hexdump command for MoonX."
+    ],
+    [
+      "cli/hostname",
+      "0.1.0",
+      "Print the current Linux network node name."
+    ],
+    [
+      "cli/id",
+      "0.1.1",
+      "Print the current process credentials on Linux."
+    ],
+    [
+      "cli/install",
+      "0.1.0",
+      "Copy regular files and create directories with a requested POSIX mode."
+    ],
+    [
+      "cli/join",
+      "0.2.10",
+      "join command for MoonX."
+    ],
+    [
+      "cli/jq",
+      "0.2.12",
+      "jq command for MoonX."
+    ],
+    [
+      "cli/jqlog",
+      "0.2.10",
+      "jqlog command for MoonX."
+    ],
+    [
+      "cli/kill",
+      "0.1.0",
+      "Translate the portable HUP, INT and TERM signals."
+    ],
+    [
+      "cli/ln",
+      "0.2.8",
+      "ln command for MoonX."
+    ],
+    [
+      "cli/ls",
+      "0.2.8",
+      "ls command for MoonX."
+    ],
+    [
+      "cli/make",
+      "0.2.12",
+      "make command for MoonX."
+    ],
+    [
+      "cli/md5sum",
+      "0.1.8",
+      "md5sum command for MoonX."
+    ],
+    [
+      "cli/mkdir",
+      "0.2.10",
+      "mkdir command for MoonX."
+    ],
+    [
+      "cli/mktemp",
+      "0.1.7",
+      "mktemp command for MoonX."
+    ],
+    [
+      "cli/mv",
+      "0.2.11",
+      "mv command for MoonX."
+    ],
+    [
+      "cli/nl",
+      "0.2.9",
+      "nl command for MoonX."
+    ],
+    [
+      "cli/nproc",
+      "0.1.0",
+      "Print the number of Linux processing units."
+    ],
+    [
+      "cli/od",
+      "0.1.8",
+      "od command for MoonX."
+    ],
+    [
+      "cli/paste",
+      "0.2.8",
+      "paste command for MoonX."
+    ],
+    [
+      "cli/patch",
+      "0.2.8",
+      "patch command for MoonX."
+    ],
+    [
+      "cli/printenv",
+      "0.2.6",
+      "printenv command for MoonX."
+    ],
+    [
+      "cli/printf",
+      "0.2.7",
+      "printf command for MoonX."
+    ],
+    [
+      "cli/ps",
+      "0.1.1",
+      "Print the command name of a selected Linux process."
+    ],
+    [
+      "cli/pwd",
+      "0.2.7",
+      "pwd command for MoonX."
+    ],
+    [
+      "cli/readlink",
+      "0.1.0",
+      "Resolve paths using GNU readlink canonicalization modes."
+    ],
+    [
+      "cli/realpath",
+      "0.1.9",
+      "realpath command for MoonX."
+    ],
+    [
+      "cli/rev",
+      "0.1.10",
+      "rev command for MoonX."
+    ],
+    [
+      "cli/rg",
+      "0.1.5",
+      "Recursive text search for MoonX."
+    ],
+    [
+      "cli/rm",
+      "0.2.8",
+      "rm command for MoonX."
+    ],
+    [
+      "cli/rmdir",
+      "0.2.7",
+      "rmdir command for MoonX."
+    ],
+    [
+      "cli/sed",
+      "0.2.8",
+      "sed command for MoonX."
+    ],
+    [
+      "cli/seq",
+      "0.2.9",
+      "seq command for MoonX."
+    ],
+    [
+      "cli/serve",
+      "0.1.6",
+      "Minimal static HTTP file server for MoonX."
+    ],
+    [
+      "cli/sh",
+      "0.2.13",
+      "sh command for MoonX."
+    ],
+    [
+      "cli/sha1sum",
+      "0.1.8",
+      "sha1sum command for MoonX."
+    ],
+    [
+      "cli/sha256sum",
+      "0.2.8",
+      "sha256sum command for MoonX."
+    ],
+    [
+      "cli/sha512sum",
+      "0.1.8",
+      "sha512sum command for MoonX."
+    ],
+    [
+      "cli/sleep",
+      "0.2.6",
+      "sleep command for MoonX."
+    ],
+    [
+      "cli/sort",
+      "0.2.11",
+      "sort command for MoonX."
+    ],
+    [
+      "cli/split",
+      "0.1.14",
+      "split command for MoonX."
+    ],
+    [
+      "cli/stat",
+      "0.1.0",
+      "Print selected GNU stat fields for filesystem entries."
+    ],
+    [
+      "cli/strings",
+      "0.1.8",
+      "strings command for MoonX."
+    ],
+    [
+      "cli/tac",
+      "0.1.11",
+      "tac command for MoonX."
+    ],
+    [
+      "cli/tail",
+      "0.2.9",
+      "tail command for MoonX."
+    ],
+    [
+      "cli/tar",
+      "0.1.0",
+      "Create, list and extract uncompressed or gzip-compressed ustar archives."
+    ],
+    [
+      "cli/tee",
+      "0.2.7",
+      "tee command for MoonX."
+    ],
+    [
+      "cli/test",
+      "0.2.9",
+      "test command for MoonX."
+    ],
+    [
+      "cli/touch",
+      "0.2.7",
+      "touch command for MoonX."
+    ],
+    [
+      "cli/tput",
+      "0.1.0",
+      "Query or expand a compiled terminal capability."
+    ],
+    [
+      "cli/tr",
+      "0.2.8",
+      "tr command for MoonX."
+    ],
+    [
+      "cli/tree",
+      "0.1.9",
+      "tree command for MoonX."
+    ],
+    [
+      "cli/true",
+      "0.2.6",
+      "true command for MoonX."
+    ],
+    [
+      "cli/truncate",
+      "0.1.0",
+      "Set the length of regular files using supported filesystem operations."
+    ],
+    [
+      "cli/tty",
+      "0.1.0",
+      "Check whether standard input is definitely redirected on POSIX."
+    ],
+    [
+      "cli/typst",
+      "0.1.4",
+      "Typst typesetting command for MoonX."
+    ],
+    [
+      "cli/uname",
+      "0.1.1",
+      "Print selected kernel information."
+    ],
+    [
+      "cli/unexpand",
+      "0.1.9",
+      "unexpand command for MoonX."
+    ],
+    [
+      "cli/uniq",
+      "0.2.10",
+      "uniq command for MoonX."
+    ],
+    [
+      "cli/unlink",
+      "0.1.8",
+      "unlink command for MoonX."
+    ],
+    [
+      "cli/unzip",
+      "0.1.0",
+      "List, verify and extract stored or deflated ZIP entries."
+    ],
+    [
+      "cli/uptime",
+      "0.1.0",
+      "Print elapsed Linux system uptime."
+    ],
+    [
+      "cli/wc",
+      "0.2.10",
+      "wc command for MoonX."
+    ],
+    [
+      "cli/wget",
+      "0.2.10",
+      "wget command for MoonX."
+    ],
+    [
+      "cli/which",
+      "0.1.8",
+      "which command for MoonX."
+    ],
+    [
+      "cli/whoami",
+      "0.1.0",
+      "Print the current effective user name on Linux."
+    ],
+    [
+      "cli/xargs",
+      "0.2.7",
+      "xargs command for MoonX."
+    ],
+    [
+      "cli/xxd",
+      "0.2.8",
+      "xxd command for MoonX."
+    ],
+    [
+      "cli/yes",
+      "0.1.7",
+      "yes command for MoonX."
+    ],
+    [
+      "cli/zcat",
+      "0.1.8",
+      "zcat command for MoonX."
+    ],
+    [
+      "cli/zip",
+      "0.1.0",
+      "Create ZIP archives containing files and directories."
+    ],
+    [
+      "cn-cheems/moongraft",
+      "0.1.0",
+      "Create and track projects from pinned templates and adopt reviewed upgrades while preserving local changes."
+    ],
+    [
+      "cn-wn/moongqlimpact",
+      "0.2.0",
+      "Trace GraphQL input and output compatibility regressions to client operations."
+    ],
+    [
+      "cosettese/batchcontour",
+      "0.22.0",
+      "Compare recurring batch plans for shared-resource capacity regressions."
+    ],
+    [
+      "gmlewis/ray-tracer",
+      "0.10.55",
+      ""
+    ],
+    [
+      "HYF-ai2006/moondlt",
+      "0.2.1",
+      "Bounded, portable AUTOSAR DLT v1 log codec and stream processing"
+    ],
+    [
+      "justjavac/string",
+      "0.1.4",
+      "StringZilla search and comparison kernels for MoonBit StringView with core-compatible signatures"
+    ],
+    [
+      "kent131452777/steimpack",
+      "0.1.0",
+      "Lossless Steim waveform codecs and miniSEED record I/O"
+    ],
+    [
+      "laplaceliu/tycho",
+      "0.11.0",
+      "Tycho RHI — unified pure-MoonBit render hardware interface (Vulkan 1.3 backend + DX12 backend seam; Metal planned)"
+    ],
+    [
+      "laplaceliu/tycho_2d",
+      "0.10.0",
+      "Tycho 2D — Skia/Impeller-inspired pure-MoonBit 2D vector, SDF, atlas, text, and compositing engine over laplaceliu/tycho"
+    ],
+    [
+      "laplaceliu/tycho_3d",
+      "0.11.0",
+      "Tycho 3D — three.js-inspired pure-MoonBit scene graph, cameras, materials, lights, shadows, and forward PBR renderer over laplaceliu/tycho"
+    ],
+    [
+      "laplaceliu/tycho_dx12",
+      "0.1.0",
+      "Pure-MoonBit Direct3D 12 bindings (zero user C, runtime-loaded d3d12.dll / dxgi.dll)"
+    ],
+    [
+      "laplaceliu/tycho_geometry",
+      "0.11.0",
+      "Tycho Geometry — zero-dependency pure-MoonBit mesh data, parametric primitive generators, and geometry-only format IO (OBJ)"
+    ],
+    [
+      "laplaceliu/tycho_image",
+      "0.9.0",
+      "Tycho Image — typed RGBA/HDR image IO (PNG/JPEG/PPM/BMP decode, PNG encode) for the Tycho stack"
+    ],
+    [
+      "laplaceliu/tycho_math",
+      "0.10.0",
+      "Tycho Math — zero-dependency pure-MoonBit fixed-dimension graphics & geometry math (glam/GLM-inspired, column-major, clip-space aware)"
+    ],
+    [
+      "laplaceliu/tycho_shader",
+      "0.9.0",
+      "GLSL (glslangValidator) and Slang shader compilation, pure-MoonBit SPIR-V reflection, and PPM/BMP image loading helpers for Tycho"
+    ],
+    [
+      "laplaceliu/tycho_ui",
+      "0.10.0",
+      "Tycho UI — Flutter-inspired pure-MoonBit declarative UI framework (three trees, Signals, single-pass BoxConstraints, GestureArena, virtualized ListView) over tycho_2d & tycho"
+    ],
+    [
+      "laplaceliu/tycho_vulkan",
+      "0.8.0",
+      "Pure-MoonBit Vulkan 1.4 bindings generated from Khronos vk.xml (zero user C)"
+    ],
+    [
+      "laplaceliu/tycho_window",
+      "0.9.0",
+      "Thin pure-MoonBit native windowing (Xlib on Linux, zero GLFW), input events, and Vulkan WSI surface helper for Tycho"
+    ],
+    [
+      "LilaLola67/moonnats",
+      "0.3.6",
+      "MoonBit NATS client with TCP/TLS, WebSocket, JetStream, KV and Object Store."
+    ],
+    [
+      "mldong/jeeflow-core",
+      "0.1.77",
+      "jeeflow workflow engine core (MoonBit port, zero registry deps)"
+    ],
+    [
+      "mldong/jeeflow-facade",
+      "0.1.77",
+      "jeeflow unified facade: flow(action, args) over the whole action surface + contract outlet layer"
+    ],
+    [
+      "mldong/jeeflow-persist",
+      "0.1.77",
+      "jeeflow dynamic table persist (DynamicTableWriter + PersistPostInterceptor + Meta)"
+    ],
+    [
+      "mldong/jeeflow-repository-mysql",
+      "0.1.77",
+      "jeeflow MySQL repository (moondb Driver trait + moonmysql async conn)"
+    ],
+    [
+      "Novanke/cairndom",
+      "0.8.25",
+      "Portable control-flow dominance, frontiers, loops and exit-path analysis."
+    ],
+    [
+      "Noverberrain/moonrdb",
+      "0.3.0",
+      "A native MoonBit Redis RDB parser and offline snapshot analysis CLI."
+    ],
+    [
+      "PingGuoMiaoMiao/moondraw",
+      "0.7.0",
+      "Structured diagram engine in MoonBit: diagrams, outlines, deps, charts, gantt, strokes -> SVG."
+    ],
+    [
+      "q2316367743/moonsearch",
+      "0.2.0",
+      "Fast file search over a persistent inverted index"
+    ],
+    [
+      "Sidney-sunny/beanstalkd",
+      "0.1.1",
+      "Binary-safe MoonBit client for the Beanstalkd job queue protocol"
+    ],
+    [
+      "thy1016/moonanthos",
+      "0.0.57",
+      ""
+    ],
+    [
+      "unmbt/moon-bump",
+      "0.2.0",
+      "An elegant, interactive version bumping and release tool for MoonBit packages."
+    ],
+    [
+      "unmbt/moon-manifest",
+      "0.4.0",
+      "Lossless MoonBit manifest queries and edits"
+    ],
+    [
+      "unmbt/moonset",
+      "0.4.1",
+      "Spec-driven MoonBit workspace release planning"
+    ],
+    [
+      "unmbt/test-moonset-cli",
+      "0.1.1",
+      "CLI MoonBit test module for moonset"
+    ],
+    [
+      "unmbt/test-moonset-core",
+      "0.1.1",
+      "Core MoonBit test module for moonset"
+    ],
+    [
+      "vectie/lepusa",
+      "0.1.7",
+      "MoonBit-native desktop application framework research and implementation."
+    ],
+    [
+      "vectie/moonleaf",
+      "0.1.53",
+      "A pure MoonBit, cross-platform document viewer and lightweight editor core."
+    ],
+    [
+      "vectie/moonlib",
+      "0.1.24",
+      "Shared utility library for the Moon suite"
+    ],
+    [
+      "vicTop-cw/vsql-mbt",
+      "0.1.0",
+      "vsql-mbt: an annotated-SQL workflow compiler frontend in MoonBit. --@var / --@check / --@sql / --@save annotations in, target-dialect SQL out. No executor, no database connections, dual js/native backends."
+    ],
+    [
+      "walkzzz/image.codec",
+      "0.1.37",
+      "MoonBit image codec: pure MoonBit backend for 18+ image formats, color, metadata, barcode."
+    ],
+    [
+      "walkzzz/image.commerce",
+      "0.1.37",
+      "MoonBit commerce scene entry: crop, color, enhance, watermark, barcode, quality."
+    ],
+    [
+      "walkzzz/image.core",
+      "0.1.37",
+      "MoonBit image core types: Image, Image16, ImageF, LoadError, traits."
+    ],
+    [
+      "walkzzz/image.doc",
+      "0.1.37",
+      "MoonBit document scene entry: OCR, barcode, document metadata, form-field imaging."
+    ],
+    [
+      "walkzzz/image.domain",
+      "0.1.37",
+      "MoonBit domain imaging: medical, remote sensing, encryption, watermark, forensics, quality."
+    ],
+    [
+      "walkzzz/image.mbt",
+      "0.1.37",
+      "MoonBit image library: pure MoonBit backend for native/wasm-gc/js/wasm multi-target support."
+    ],
+    [
+      "walkzzz/image.media",
+      "0.1.37",
+      "MoonBit media scene entry: codec, metadata, transform, encryption, pipeline."
+    ],
+    [
+      "walkzzz/image.photography",
+      "0.1.37",
+      "MoonBit computational photography: HDR, night shot, depth, bokeh, fusion, stitch, superres."
+    ],
+    [
+      "walkzzz/image.pro",
+      "0.1.37",
+      "MoonBit pro scene entry: detection, segmentation, feature, frequency, 3D, vision, photography, domain."
+    ],
+    [
+      "walkzzz/image.process",
+      "0.1.37",
+      "MoonBit image processing: color, transform, filter, edge, feature, enhance, segment, detection."
+    ],
+    [
+      "walkzzz/image.vision",
+      "0.1.37",
+      "MoonBit computer vision: OCR, face recognition, pose estimation, SLAM, video, 3D vision."
+    ],
+    [
+      "wdgodghl/moonantlr",
+      "0.2.0",
+      "MoonBit runtime and tooling for ANTLR4 grammars"
+    ],
+    [
+      "wdgodghl/moonwren",
+      "0.10.0",
+      "A Wren-compatible scripting language implementation in MoonBit"
+    ],
+    [
+      "wzzc-dev/moui",
+      "0.10.3",
+      "MoUI is a multi-platform MoonBit GUI framework"
+    ],
+    [
+      "wzzc-dev/moui_3d",
+      "0.10.3",
+      "Experimental 3D scene and glTF viewer addon for MoUI"
+    ],
+    [
+      "wzzc-dev/moui_3d_physics",
+      "0.10.3",
+      "Neutral 3D physics contracts for MoUI"
+    ],
+    [
+      "wzzc-dev/moui_3d_physics_rapier",
+      "0.10.3",
+      "Rapier 3D backend adapter for MoUI physics"
+    ],
+    [
+      "wzzc-dev/moui_3d_xr",
+      "0.10.3",
+      "Neutral WebXR and OpenXR contracts for MoUI"
+    ],
+    [
+      "wzzc-dev/moui_agent",
+      "0.10.3",
+      "MoUI agent protocol layer: observable/controllable runtime surface for external agents"
+    ],
+    [
+      "wzzc-dev/moui_agent_mcp",
+      "0.10.3",
+      "MCP JSON-RPC router and stdio transport exposing a MoUI AgentHost to external agents"
+    ],
+    [
+      "wzzc-dev/moui_cli",
+      "0.10.3",
+      "Standalone project generator and environment doctor for MoUI"
+    ],
+    [
+      "wzzc-dev/moui_devtools",
+      "0.10.3",
+      "Repo-local MoUI inspector snapshot summaries and debug formatters"
+    ],
+    [
+      "wzzc-dev/moui_i18n",
+      "0.10.3",
+      "Pure target-neutral internationalization addon for MoUI"
+    ],
+    [
+      "wzzc-dev/moui_markdown",
+      "0.10.3",
+      "Reusable Markdown editing chrome components for MoUI (outline, find/replace, format palette, document info, HTML export)"
+    ],
+    [
+      "wzzc-dev/moui_metal_renderer",
+      "0.10.3",
+      "Experimental direct Metal renderer for MoUI: no Skia, no wgpu"
+    ],
+    [
+      "wzzc-dev/moui_p5",
+      "0.10.3",
+      "p5-style creative coding for MoUI: sketch lifecycle, color, math, paths, images, and surfaces drawn through MoUI command streams"
+    ],
+    [
+      "wzzc-dev/moui_richtext",
+      "0.10.3",
+      "Optional rich text and markdown addon for MoUI"
+    ],
+    [
+      "wzzc-dev/moui_skia",
+      "0.10.3",
+      "MoonBit bindings for the Skia Graphics Library"
+    ],
+    [
+      "wzzc-dev/moui_skia_renderer",
+      "0.10.3",
+      "Native Skia renderer provider for MoUI"
+    ],
+    [
+      "wzzc-dev/moui_sun",
+      "0.10.3",
+      "Experimental MoonBit-native CPU raster stack for MoUI"
+    ],
+    [
+      "wzzc-dev/moui_sun_renderer",
+      "0.10.3",
+      "Experimental Sun CPU raster renderer provider for MoUI"
+    ],
+    [
+      "wzzc-dev/moui_terminal_host",
+      "0.10.3",
+      "Experimental terminal host: raw-mode TTY input channels for the MoUI TUI renderer"
+    ],
+    [
+      "wzzc-dev/moui_text_providers",
+      "0.10.3",
+      "Platform text providers for MoUI renderers"
+    ],
+    [
+      "wzzc-dev/moui_theme",
+      "0.10.3",
+      "Source-mapped design system adapters and first-party visual themes for MoUI"
+    ],
+    [
+      "wzzc-dev/moui_tui",
+      "0.10.3",
+      "Terminal cell model: colors, attributes, rows and a damage-tracked screen buffer"
+    ],
+    [
+      "wzzc-dev/moui_tui_renderer",
+      "0.10.3",
+      "Experimental terminal cell renderer: projects MoUI semantics frames into ANSI text"
+    ],
+    [
+      "wzzc-dev/moui_web_renderer",
+      "0.10.3",
+      "Browser WebGPU renderer with Canvas2D fallback providers for MoUI"
+    ],
+    [
+      "wzzc-dev/moui_webview",
+      "0.10.3",
+      "WebView platform view addon for MoUI: wraps platform-native WebView backends (WKWebView, WebKitGTK, WebView2) into MoUI's declarative view tree."
+    ],
+    [
+      "wzzc-dev/moui_wgpu_renderer",
+      "0.10.3",
+      "Experimental native WGPU renderer for MoUI"
+    ],
+    [
+      "yiii0012/mooniperf",
+      "0.1.4",
+      "iperf3-compatible network throughput measurement tool, written in pure MoonBit"
+    ],
+    [
+      "zhanshishan/liwenfuel",
+      "0.1.1",
+      "Engine-agnostic, independently verifiable, statically boundable WebAssembly fuel metering (LFS-1)"
+    ]
+  ],
+  "removed": []
+}

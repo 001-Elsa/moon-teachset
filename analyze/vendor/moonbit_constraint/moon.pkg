@@ -1,0 +1,2 @@
+// Upstream 0.1.0 uses legacy derive placement and implicit trait-method promotion.
+options("warn-list": "-27-79")

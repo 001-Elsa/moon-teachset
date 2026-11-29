@@ -1,0 +1,6 @@
+members = [
+  "./acceptance",
+  "./analyze",
+  "./analyze/vendor/moonbit_constraint",
+  "./verify",
+]

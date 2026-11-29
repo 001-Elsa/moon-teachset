@@ -1,0 +1,8 @@
+import {
+  "001-Elsa/teachverify" @v,
+  "moonbitlang/core/json",
+}
+
+supported_targets = "-all+js"
+
+pkgtype(kind: "executable")

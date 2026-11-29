@@ -1,0 +1,4 @@
+import {
+  "001-Elsa/teachverify" @v,
+  "001-Elsa/teachset" @a,
+} for "test"

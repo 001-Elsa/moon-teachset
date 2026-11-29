@@ -29,6 +29,7 @@ moon run acceptance/demo
 | [功能重叠说明](NOVELTY.md) | 已有项目、实际复用的能力、快照边界。 |
 
 Mooncakes 模块名为 `001-Elsa/teachverify` 与 `001-Elsa/teachset`，版本均为 `0.1.0`。
+本项目自有代码采用 MIT 许可证；`analyze/vendor/moonbit_constraint` 保留其上游 Apache-2.0 许可证。
 
 ## 作为外部调用者
 

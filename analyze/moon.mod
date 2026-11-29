@@ -2,6 +2,7 @@ name = "001-Elsa/teachset"
 version = "0.1.0"
 readme = "README.md"
 repository = "https://github.com/001-Elsa/moon-teachset"
+license = "MIT"
 description = "Certified minimum teaching sets for finite prediction tables"
 keywords = ["machine-teaching", "set-cover", "certificates"]
 import {

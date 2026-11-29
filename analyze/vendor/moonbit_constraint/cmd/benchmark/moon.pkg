@@ -1,5 +1,0 @@
-import {
-  "mjfmjf879/moonbit_constraint" @constraint,
-}
-
-pkgtype(kind: "executable")

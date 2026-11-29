@@ -1,23 +1,32 @@
-# 001-Elsa/teachset 0.1.0 — certificate-producing analyzer
+# 001-Elsa/teachset 0.2.0
 
-`analyze(task, limits)` runs `analyze_with(task, limits, Constraint)`. `analyze_with(task, limits, Proposed(indices))` accepts a proposed lesson from **any external optimizer**. Indices are zero-based positions in `task.allowed`; they are neither question table columns nor sorted IDs. The external optimizer runs before the library call and is responsible for its own isolation; no untrusted callback can hang the library. `Certified(c)` is produced only after `001-Elsa/teachverify.verify(original_task, c, remaining_limits)` succeeds. `InvalidInput(reason)` denotes a detected invalid task/negative limit. Bad, inadequate, or nonminimum proposals, truncated search and bounded work overflow are `Inconclusive`, not mathematical impossibility. A detected indistinguishable rival takes precedence over any proposed lesson; a sole rule needs no examples or backend.
+`analyze(task, limits)` reads one complete prediction table and returns one of three outcomes:
 
-## Dependencies and reproducibility
+- `Certified(MinimumLesson(lesson, witnesses))`: `lesson` is a shortest sequence of allowed question IDs and the target's own labels. Among lessons of that length, it is the first combination in the declared order of `allowed`.
+- `Certified(IndistinguishableRival(id))`: rule `id` gives the target's label on every allowed question, so no lesson from this pool can separate them.
+- `InvalidInput(reason)` for a malformed table or a negative limit, and `Inconclusive` when the shared work budget runs out before either result is proved.
 
-The supported Moon CLI uses version-qualified imports in `moon.mod` and paths in the **parent `moon.work`**. In that workspace `001-Elsa/teachverify@0.1.0` is the sibling `../verify`, and `mjfmjf879/moonbit_constraint@0.1.0` is the checked-in [pinned upstream ZIP](https://download.mooncakes.io/user/mjfmjf879/moonbit_constraint/0.1.0.zip), expanded under `vendor/moonbit_constraint`. SHA-256 of `vendor/solver.zip`: `5c945028997fdc67788a59b2314d609f956bf935020939d775a0ddf5ef829a7b`. No solver logic changes; the root `moon.pkg` in the extracted release adds only `-27-79` for two known legacy syntax diagnostics under this compiler. All upstream `.mbt` sources and license are retained. Run from this directory:
+There is no follow-up question, no hypothesis to accept or reject, and no candidate submission API. A certificate is emitted only after `001-Elsa/teachverify.verify` accepts it against the original table. Running out of budget is not a claim that no lesson exists.
+
+## Dependencies
+
+The module imports `001-Elsa/teachverify@0.1.0`, resolved by the parent `moon.work` to `../verify`. It does not import or vendor a solver. From this directory:
 
 ```sh
 export PATH="$HOME/.moon/bin:$PATH"
 moon check . -d && moon test . -d
 ```
 
-## Algorithm and trust boundary
+## How a lesson is chosen
 
-Validate structure using the verifier. Build a difference table (one set of excluded rivals per question), following declared rule and allowed-question order. If some rival agrees on all allowed questions, send that rival's ID to the verifier. Otherwise use unit-cost `set_covering`; ask the real CP optimizer for an incumbent and extract `selected_sets`. For a candidate of size `k>0`, preflight `C(n,k-1)` against `max_combinations`, `max_items` and remaining fuel, with a capped `Int64` recurrence. Prior to every multiplication the accumulator fits in signed 32 bits, and so does the multiplier. For every size-`k-1` allowed-index tuple, emit the **first surviving nontarget rule in declared row order**, stopping immediately if none exists. The final verifier independently checks both upper and lower evidence. `k=1` has exactly one lower witness (the empty tuple); `k=0` has none. For tied optima, the pinned backend's traversal selects a reproducible candidate; the public contract is *not* to choose the lexicographically smallest optimum. Every emitted lesson is ordered by `allowed`, even externally proposed ones.
+Structural validation is delegated to the verifier. The analyzer then rebuilds the allowed columns in their declared order and charges the same successful validation cost again: `1 + |rules| + |questions| + |allowed|`. A table with only the target row yields an empty lesson.
 
-## Hard limits and non-guarantees
+If any other row matches the target on all allowed questions, that row's ID is returned. The scan follows declared rule order and stops at the first such row. Otherwise every width from 1 through the number of allowed questions is examined. A width is the lexicographic sequence of strictly increasing allowed indexes. The first selection that makes every rival disagree on at least one selected question is the lesson. Shorter widths have already failed, so the length is minimum for this table. The labels in the lesson are copied from the target row; they are not supplied by the caller.
 
-- `max_steps` is one **shared structural fuel** for successful initial validation, preparation, CP search nodes, generation, and final verification; it is not reset at stage boundaries. The validation cost charged on success is `1 + |rules| + |questions| + |allowed|`, matching the pinned sibling verifier. Every generation row/cell/tuple iteration is metered, and advancing a tuple is charged its length. The verifier only gets remaining fuel. Detection of invalidity may require more fuel than supplied; resource exhaustion never becomes a claim.
-- The CP backend hard-limits **admitted search nodes**, not milliseconds. Upstream `problem_library.mbt`'s `SetCovering::solve` invokes `Solver::optimize`, which changes the solution-count limit, **not** the node limit. `solver.mbt`'s `search_node` checks `stats.nodes >= config.node_limit` **before** incrementing and processing the node. The adapter configures the underlying solver with `node_budget(min(remaining_steps,32768))` and never calls solve on zero fuel. It charges `stats.node_count()` and rejects `stats.is_truncated()`, even if a candidate solution was returned. Internal model construction, cloning, hashing, string comparisons and propagation per node are not counted as independent instructions. This is not a real-time or byte-accurate sandbox.
-- Solver construction/search is restricted to at most 64 allowed questions and 512 rivals (otherwise undetermined), with at most 32,768 visited nodes. This bounds the size of any one upstream primitive; caps only apply after trivial/rival handling. External `Proposed` inputs skip CP entirely; they do not bypass generation or verification limits. Cap request bytes separately at any service boundary if needed.
-- `max_items` is the sibling verifier's input-array and label-cell cap and also limits generated witnesses. `max_combinations` bounds the number of lower witnesses, including the empty tuple when `k=1`. Neither is a limit on UTF-8 bytes. The complete lower certificate may be exponential; no approximate fallback is mislabeled as a proof.
+For a lesson of length `k > 0`, the analyzer emits one rival ID for every increasing `(k - 1)`-tuple of allowed positions. Each ID is the first rival, in declared row order, that still agrees with the target on that tuple. The final verifier checks the lesson and those witnesses independently. `k = 1` has exactly one empty tuple. The binomial count uses the smaller arm and stops when the witness list cannot fit `max_combinations`, `max_items`, or the remaining step budget.
+
+## Budget
+
+`max_steps` is one shared structural fuel for validation, table scanning, combination walking, witness generation, and final verification. It is not reset between stages and is neither milliseconds nor a byte cap. `max_items` limits structural arrays and generated witnesses. `max_combinations` limits the lower-bound tuples, including the single empty tuple of a one-question lesson. Callers parsing untrusted files should apply a byte limit before decoding.
+
+The search only walks combinations of this table's allowed indexes. It does not construct a reusable optimizer, accept an externally proposed index list, or turn a partial result into a proof.

@@ -8,25 +8,10 @@ pub(all) enum Analysis {
 }
 
 ///|
-/// External optimizers submit candidate indices in Task.allowed order, not a proof.
-/// This data boundary deliberately accepts no uninterruptible callbacks.
-#derive(Debug, Eq)
-pub(all) enum Backend {
-  Constraint
-  Proposed(Array[Int32])
-}
-
-///|
 pub extend Analysis with Eq::{equal, not_equal}
 
 ///|
-pub extend Backend with Eq::{equal, not_equal}
-
-///|
 pub extend Analysis with @debug.Debug::{to_repr}
-
-///|
-pub extend Backend with @debug.Debug::{to_repr}
 
 ///|
 priv suberror Unfinished {
@@ -47,52 +32,41 @@ fn Budget::take(b : Budget, n : Int32) -> Unit raise Unfinished {
 }
 
 ///|
-/// No optimized backend may issue a claim. Verify against original input, not a reduced cover matrix.
+/// A produced certificate is accepted only against the original table.
 fn finish(
   t : @v.Task,
   l : @v.Limits,
   b : Budget,
   c : @v.Certificate,
 ) -> Analysis {
-  match @v.verify(t, c, { ..l, max_steps: b.left, }) {
+  match @v.verify(t, c, { ..l, max_steps: b.left }) {
     ValidMinimum(_) | ValidRival(_) => Certified(c)
     Invalid(_) | Inconclusive => Inconclusive
   }
 }
 
 ///|
+/// One closed call. The whole prediction table is already present; nothing is queried,
+/// hypothesized, or revised. The result is either one minimum labeled lesson or one
+/// rival that matches the target on every allowed question.
 pub fn analyze(task : @v.Task, limits : @v.Limits) -> Analysis {
-  analyze_with(task, limits, Constraint)
-}
-
-///|
-pub fn analyze_with(
-  task : @v.Task,
-  limits : @v.Limits,
-  backend : Backend,
-) -> Analysis {
   match @v.validate_task(task, limits) {
     TaskInvalid(msg) => InvalidInput(msg)
     TaskInconclusive => Inconclusive
-    TaskValid => run(task, limits, backend) catch { Stop => Inconclusive }
+    TaskValid => run(task, limits) catch { Stop => Inconclusive }
   }
 }
 
 ///|
-fn run(
-  t : @v.Task,
-  l : @v.Limits,
-  backend : Backend,
-) -> Analysis raise Unfinished {
-  let b : Budget = { left: l.max_steps, }
-  // validate_task on TaskValid consumed exactly these steps. Charge separately to avoid overflow.
-  b.take(1)
-  b.take(t.rules.length())
-  b.take(t.questions.length())
-  b.take(t.allowed.length())
-  if t.rules.length() == 1 {
-    return finish(t, l, b, @v.MinimumLesson([], []))
-  }
+priv struct Sheet {
+  task : @v.Task
+  cols : Array[Int32]
+  rivals : Array[Int32]
+  truth : Array[String]
+}
+
+///|
+fn sheet(t : @v.Task, b : Budget) -> Sheet raise Unfinished {
   let qmap : Map[String, Int32] = Map([])
   for i, q in t.questions {
     b.take(1)
@@ -113,90 +87,123 @@ fn run(
       rivals.push(i)
     }
   }
-  let truth = t.labels[target]
-  let n = cols.length()
+  { task: t, cols, rivals, truth: t.labels[target] }
+}
+
+///|
+/// Whether this exact allowed-index selection makes every rival disagree somewhere.
+fn separates(s : Sheet, b : Budget, pick : Array[Int32]) -> Bool raise Unfinished {
+  for r in s.rivals {
+    b.take(1)
+    let mut separated = false
+    for j in pick {
+      b.take(1)
+      if s.task.labels[r][s.cols[j]] != s.truth[s.cols[j]] {
+        separated = true
+        break
+      }
+    }
+    if !separated {
+      return false
+    }
+  }
+  true
+}
+
+///|
+/// Walk allowed-index combinations of one fixed width, in lexicographic order.
+fn first_of_width(
+  s : Sheet,
+  b : Budget,
+  width : Int32,
+) -> Array[Int32]? raise Unfinished {
+  let n = s.cols.length()
+  if width == 0 {
+    b.take(1)
+    return if separates(s, b, []) { Some([]) } else { None }
+  }
+  b.take(width)
+  let pick = Array::makei(width, i => i)
+  while true {
+    b.take(1)
+    if separates(s, b, pick) {
+      let hit = Array::make(width, 0)
+      for i, j in pick {
+        hit[i] = j
+      }
+      return Some(hit)
+    }
+    b.take(width)
+    if !@v.next_combination(pick, n) {
+      break
+    }
+  }
+  None
+}
+
+///|
+fn run(t : @v.Task, l : @v.Limits) -> Analysis raise Unfinished {
+  let b : Budget = { left: l.max_steps }
+  // validate_task on TaskValid consumed exactly these steps. Charge them again
+  // so the remaining budget matches the verifier's accounting.
+  b.take(1)
+  b.take(t.rules.length())
+  b.take(t.questions.length())
+  b.take(t.allowed.length())
+  if t.rules.length() == 1 {
+    return finish(t, l, b, @v.MinimumLesson([], []))
+  }
+  let s = sheet(t, b)
+  let n = s.cols.length()
   b.take(n)
-  let cover : Array[Array[Int32]] = Array::makei(n, _ => [])
-  for rid, r in rivals {
+  for r in s.rivals {
     b.take(1)
     let mut differs = false
-    for j, col in cols {
+    for col in s.cols {
       b.take(1)
-      if t.labels[r][col] != truth[col] {
+      if t.labels[r][col] != s.truth[col] {
         differs = true
-        cover[j].push(rid)
+        break
       }
     }
     if !differs {
       return finish(t, l, b, @v.IndistinguishableRival(t.rules[r]))
     }
   }
-  let proposed = match backend {
-    Proposed(ids) => ids
-    Constraint => {
-      if b.left == 0 {
-        raise Stop
+  // Shortest first. Failure of every smaller width is why the hit is minimum.
+  let mut chosen : Array[Int32] = []
+  let mut found = false
+  for width in 1..=n {
+    b.take(1)
+    match first_of_width(s, b, width) {
+      Some(pick) => {
+        chosen = pick
+        found = true
+        break
       }
-      // Upstream enumerates candidate solutions. Cap working set even on generous caller budgets.
-      if n > 64 || rivals.length() > 512 {
-        raise Stop
-      }
-      b.take(n)
-      let model = match
-        @cp.set_covering(rivals.length(), cover, Array::make(n, 1)) {
-        Some(m) => m
-        None => raise Stop
-      }
-      if b.left == 0 {
-        raise Stop
-      }
-      let node_cap = if b.left < 32768 { b.left } else { 32768 }
-      model.solver.configure(@cp.default_search_config().node_budget(node_cap))
-      let best = model.solve()
-      let stats = model.stats()
-      b.take(stats.node_count())
-      if stats.is_truncated() {
-        raise Stop
-      }
-      match best {
-        Some(opt) => {
-          b.take(n)
-          model.selected_sets(opt.solution())
-        }
-        None => raise Stop
-      }
+      None => ()
     }
   }
-  let k = proposed.length()
-  // There is at least one rival here. Reject malformed backend data as an uncertified result.
-  if k == 0 || k > n {
+  if !found {
     raise Stop
   }
-  let selected : Map[Int32, Bool] = Map([])
-  for j in proposed {
-    b.take(1)
-    if j < 0 || j >= n || selected.contains(j) {
-      raise Stop
-    }
-    selected[j] = true
-  }
+  let k = chosen.length()
   let lesson : Array[(String, String)] = []
-  for j, col in cols {
+  for j in chosen {
     b.take(1)
-    if selected.contains(j) {
-      lesson.push((t.allowed[j], truth[col]))
-    }
+    let col = s.cols[j]
+    lesson.push((t.allowed[j], s.truth[col]))
   }
-  // C(n,k-1), stop at first over-cap intermediate. Before multiplication acc is at
-  // most Int.MAX_VALUE, so acc * n fits signed Int64. Use the smaller binomial arm.
-  let r = k - 1
-  let width = if r < n - r { r } else { n - r }
+  // Number of (k-1)-subsets, using the smaller binomial arm. Stop before
+  // allocating a witness list that cannot fit the remaining budget.
+  let arm = k - 1
+  let span = if arm < n - arm { arm } else { n - arm }
   let cap = l.max_combinations.min(l.max_items).min(b.left)
-  if cap < 1 {
+  if k > 1 && cap < 1 {
     raise Stop
   }
   let mut count = 1L
-  for i in 0..<width {
+  for i in 0..<span {
     b.take(1)
     count = count * (n - i).to_int64() / (i + 1).to_int64()
     if count > cap.to_int64() {
@@ -204,35 +211,39 @@ fn run(
     }
   }
   let lower : Array[String] = []
-  b.take(k - 1)
-  let tuple = Array::makei(k - 1, i => i)
+  if arm > 0 {
+    b.take(arm)
+  }
+  let tuple = Array::makei(arm, i => i)
   while true {
     if lower.length() >= l.max_combinations || lower.length() >= l.max_items {
       raise Stop
     }
     b.take(1)
-    let mut found = false
-    for r in rivals {
+    let mut hit : Int32? = None
+    for r in s.rivals {
       b.take(1)
       let mut agrees = true
       for j in tuple {
         b.take(1)
-        if t.labels[r][cols[j]] != truth[cols[j]] {
+        if t.labels[r][s.cols[j]] != s.truth[s.cols[j]] {
           agrees = false
           break
         }
       }
       if agrees {
-        lower.push(t.rules[r])
-        found = true
+        hit = Some(r)
         break
       }
     }
-    // This (k-1)-tuple is already a teaching set: candidate was not minimum.
-    if !found {
-      raise Stop
+    match hit {
+      None => raise Stop
+      Some(r) => lower.push(t.rules[r])
     }
-    b.take(tuple.length())
+    if arm == 0 {
+      break
+    }
+    b.take(arm)
     if !@v.next_combination(tuple, n) {
       break
     }

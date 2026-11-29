@@ -1,5 +1,5 @@
 ///|
-/// Independent truth oracle: all subsets, no set-cover model, no certificate helper.
+/// Independent truth oracle: all subsets, no analyzer search, no certificate helper.
 fn brute(task : @v.Task, target : Int32, allowed_mask : Int32) -> Int32? {
   let mut best = 9
   for mask in 0..<8 {

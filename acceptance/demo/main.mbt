@@ -53,7 +53,7 @@ fn main {
     }
     _ => abort("应当生成 XOR 最小性证明")
   }
-  println("  手写教材 01、11 也不需要信任求解器：")
+  println("  手写教材 01、11 也可以单独核验：")
   show(
     task,
     MinimumLesson([("01", "亮"), ("11", "灭")], ["OR", "OR", "LEFT", "ZERO"]),

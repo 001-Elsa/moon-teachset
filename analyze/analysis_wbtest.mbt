@@ -17,54 +17,34 @@ fn xor_task() -> @v.Task {
 
 ///|
 fn generous() -> @v.Limits {
-  { max_items: 1000, max_combinations: 1000, max_steps: 100000, }
+  { max_items: 1000, max_combinations: 1000, max_steps: 100000 }
 }
 
 ///|
-test "pinned CP backend and re-verification, deterministic" {
+test "shortest allowed-order lesson, then the same answer again" {
   let t = xor_task()
   let lim = generous()
-  let a = analyze(t, lim)
-  guard a is Certified(c) else { fail("expected minimum") }
-  assert_true(@v.verify(t, c, lim) is ValidMinimum(2))
-  assert_true(analyze(t, lim) == a)
-}
-
-///|
-test "external reversed indices canonicalize in allowed order; lower witnesses use same order" {
-  let t = xor_task()
-  let lim = generous()
-  guard analyze_with(t, lim, Proposed([1, 0]))
-    is Certified(MinimumLesson(lesson, lower)) else {
-    fail("expected certified")
+  guard analyze(t, lim) is Certified(MinimumLesson(lesson, lower)) else {
+    fail("expected minimum")
   }
   assert_true(lesson == [("11", "0"), ("01", "1")])
   assert_true(lower == ["zero", "or", "or", "or"])
-  assert_true(analyze_with(t, lim, Proposed([0, 2])) is Certified(_))
+  assert_true(analyze(t, lim) == Certified(@v.MinimumLesson(lesson, lower)))
 }
 
 ///|
-test "never accept a nonminimum, insufficient or malformed backend proposal" {
-  for ids in [[0, 1, 2], [0], [1, 2], [0, 0], [-1], [100], []] {
-    assert_true(
-      analyze_with(xor_task(), generous(), Proposed(ids)) is Inconclusive,
-    )
-  }
-}
-
-///|
-test "rival preferred when present and original indices respected" {
-  let t = { ..xor_task(), allowed: ["01", "10", "00"], }
+test "a rival that matches on every allowed question is returned as-is" {
+  let t = { ..xor_task(), allowed: ["01", "10", "00"] }
   let lim = generous()
   assert_true(analyze(t, lim) == Certified(@v.IndistinguishableRival("or")))
   assert_true(
-    analyze({ ..t, allowed: [], }, lim) ==
+    analyze({ ..t, allowed: [] }, lim) ==
     Certified(@v.IndistinguishableRival("or")),
   )
 }
 
 ///|
-test "k zero, k one with one empty lower tuple and multiclass labels" {
+test "one rule needs no lesson; one disagreement needs one question" {
   let t : @v.Task = {
     rules: ["T"],
     target: "T",
@@ -74,7 +54,7 @@ test "k zero, k one with one empty lower tuple and multiclass labels" {
   }
   let lim = generous()
   assert_true(
-    analyze(t, { ..lim, max_combinations: 0, }) ==
+    analyze(t, { ..lim, max_combinations: 0 }) ==
     Certified(@v.MinimumLesson([], [])),
   )
   let one : @v.Task = {
@@ -87,25 +67,25 @@ test "k zero, k one with one empty lower tuple and multiclass labels" {
   assert_true(
     analyze(one, lim) == Certified(@v.MinimumLesson([("q", "red")], ["a"])),
   )
-  assert_true(analyze(one, { ..lim, max_combinations: 0, }) is Inconclusive)
+  assert_true(analyze(one, { ..lim, max_combinations: 0 }) is Inconclusive)
 }
 
 ///|
-test "invalid inputs distinct from exhausted budget" {
+test "invalid tables stay distinct from an exhausted budget" {
   let t = xor_task()
   let l = generous()
-  assert_true(analyze({ ..t, target: "?", }, l) is InvalidInput(_))
-  assert_true(analyze({ ..t, labels: [], }, l) is InvalidInput(_))
-  assert_true(analyze({ ..t, allowed: ["01", "01"], }, l) is InvalidInput(_))
-  assert_true(analyze(t, { ..l, max_steps: -1, }) is InvalidInput(_))
-  assert_true(analyze(t, { ..l, max_items: 19, }) is Inconclusive)
-  assert_true(analyze(t, { ..l, max_steps: 0, }) is Inconclusive)
-  assert_true(analyze(t, { ..l, max_combinations: 3, }) is Inconclusive)
-  assert_true(analyze(t, { ..l, max_combinations: 4, }) is Certified(_))
+  assert_true(analyze({ ..t, target: "?" }, l) is InvalidInput(_))
+  assert_true(analyze({ ..t, labels: [] }, l) is InvalidInput(_))
+  assert_true(analyze({ ..t, allowed: ["01", "01"] }, l) is InvalidInput(_))
+  assert_true(analyze(t, { ..l, max_steps: -1 }) is InvalidInput(_))
+  assert_true(analyze(t, { ..l, max_items: 19 }) is Inconclusive)
+  assert_true(analyze(t, { ..l, max_steps: 0 }) is Inconclusive)
+  assert_true(analyze(t, { ..l, max_combinations: 3 }) is Inconclusive)
+  assert_true(analyze(t, { ..l, max_combinations: 4 }) is Certified(_))
 }
 
 ///|
-test "global meter includes final verification at exact budget boundary" {
+test "the shared meter includes the final verification" {
   let t : @v.Task = {
     rules: ["T"],
     questions: [],
@@ -114,30 +94,51 @@ test "global meter includes final verification at exact budget boundary" {
     labels: [[]],
   }
   let l = generous()
-  // Initial validate costs 2, final verify costs another 2 plus one row check.
-  assert_true(analyze(t, { ..l, max_steps: 4, }) is Inconclusive)
-  assert_true(analyze(t, { ..l, max_steps: 5, }) is Certified(_))
+  // Initial validation costs 2. Final verification costs another 2 plus one row check.
+  assert_true(analyze(t, { ..l, max_steps: 4 }) is Inconclusive)
+  assert_true(analyze(t, { ..l, max_steps: 5 }) is Certified(_))
 }
 
 ///|
-test "overlarge binomial witness volumes stop before building evidence" {
-  let qs = Array::makei(64, i => "q\{i}")
+test "equal lengths keep the earliest allowed-index combination" {
   let t : @v.Task = {
-    rules: ["t", "r"],
+    rules: ["t", "left", "right"],
+    questions: ["p", "q"],
+    labels: [["1", "1"], ["0", "1"], ["1", "0"]],
+    target: "t",
+    allowed: ["q", "p"],
+  }
+  // q separates only right, and p separates only left, so both questions are required.
+  // Their only length-2 combination follows allowed order: q, then p.
+  guard analyze(t, generous()) is Certified(MinimumLesson(lesson, lower)) else {
+    fail("expected the two-question lesson")
+  }
+  assert_true(lesson == [("q", "1"), ("p", "1")])
+  // Empty subset, then {q}, then {p}. left survives the first two; right survives {p}.
+  assert_true(lower == ["left", "right"])
+}
+
+///|
+test "a wide lesson stops before allocating an impossible witness list" {
+  let qs = Array::makei(16, i => "q\{i}")
+  let target = Array::make(16, "yes")
+  let labels : Array[Array[String]] = [target]
+  let rules : Array[String] = ["t"]
+  for bit in 0..<16 {
+    rules.push("r\{bit}")
+    labels.push(Array::makei(16, i => if i == bit { "no" } else { "yes" }))
+  }
+  let t : @v.Task = {
+    rules,
     questions: qs,
     allowed: qs,
     target: "t",
-    labels: [Array::make(64, "yes"), Array::make(64, "no")],
+    labels,
   }
   assert_true(
-    analyze_with(
+    analyze(
       t,
-      {
-        max_steps: 2147483647,
-        max_items: 2147483647,
-        max_combinations: 2147483647,
-      },
-      Proposed(Array::makei(33, i => i)),
+      { max_steps: 100000, max_items: 1000, max_combinations: 1000 },
     )
     is Inconclusive,
   )
